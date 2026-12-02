@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jujutsu Kaisen | Selectores de JavaScript</title>
+  <style>
+    :root { --fondo:#0d0b1a; --panel:#1b1440; --acento:#7b5cff; --claro:#b9a6ff; --oro:#ffd24d; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"Segoe UI", Arial, sans-serif; background:var(--fondo); color:#eee; }
+    .hero { text-align:center; padding:32px 16px; background:linear-gradient(160deg,#2a1b6e,#0d0b1a); border-bottom:3px solid var(--acento); }
+    .hero h1 { margin:8px 0 0; font-size:2.4rem; color:var(--claro); letter-spacing:2px; }
+    .hero p { margin:4px 0 0; color:#aaa; }
+    .emblema { width:80px; animation:girar 12s linear infinite; }
+    @keyframes girar { to { transform:rotate(360deg); } }
+    main { max-width:960px; margin:auto; padding:0 16px 24px; }
+    .panel { background:var(--panel); border-radius:10px; padding:16px; margin:16px auto; max-width:960px; }
+    .panel h2 { margin:0 0 10px; font-size:1.1rem; color:var(--claro); }
+    #panel-botones { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; }
+    button { background:var(--acento); color:#fff; border:0; padding:10px 16px; border-radius:6px; cursor:pointer; font-size:.9rem; transition:.2s; }
+    button:hover { background:#9a82ff; transform:translateY(-2px); }
+    button.secundario { background:#444; }
+    .filtros { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px; }
+    .filtro { background:#2c2266; }
+    .filtro.activo { background:var(--oro); color:#000; }
+    input[type="text"] { width:100%; padding:10px; border-radius:6px; border:1px solid var(--acento); background:var(--fondo); color:#fff; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:16px; margin-top:16px; }
+    .personaje { background:var(--panel); border-radius:12px; padding:16px; text-align:center; border:2px solid transparent; transition:.25s; }
+    .personaje:hover { transform:translateY(-4px); border-color:var(--acento); }
+    .personaje h3 { margin:10px 0 4px; }
+    .tecnica { margin:0 0 10px; color:#aaa; font-size:.9rem; }
+    .badge { background:var(--acento); padding:3px 10px; border-radius:20px; font-size:.75rem; }
+    .avatar { position:relative; width:110px; height:110px; margin:auto; border-radius:50%; overflow:hidden; background:linear-gradient(135deg,var(--acento),#2a1b6e); display:flex; align-items:center; justify-content:center; }
+    .avatar .inicial { font-size:2.6rem; font-weight:bold; }
+    .avatar img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+    .resaltado { background:#3b2a9a; border-color:var(--oro); }
+    .oculto { display:none; }
+    .radios { display:flex; flex-wrap:wrap; gap:16px; }
+    #resultado { background:#000; border:1px dashed var(--acento); border-radius:8px; padding:14px; margin:16px 0; min-height:50px; color:var(--oro); }
+    footer { text-align:center; padding:16px; color:#888; }
+  </style>
+</head>
+<body>
+
+  <!-- ENCABEZADO -->
+  <header class="hero">
+    <svg class="emblema" viewBox="0 0 100 100" aria-hidden="true">
+      <circle cx="50" cy="50" r="44" fill="none" stroke="#7b5cff" stroke-width="3" stroke-dasharray="8 6"/>
+      <circle cx="50" cy="50" r="30" fill="none" stroke="#b9a6ff" stroke-width="2"/>
+      <circle cx="50" cy="50" r="8" fill="#ffd24d"/>
+    </svg>
+    <h1 id="titulo">Jujutsu Kaisen</h1>
+    <p id="subtitulo">Colegio de Hechicería de Tokio</p>
+  </header>
+
+  <!-- BOTONES DE LOS SELECTORES -->
+  <nav class="panel" id="panel-botones">
+    <button id="btnId">getElementById</button>
+    <button id="btnClase">getElementsByClassName</button>
+    <button id="btnTag">getElementsByTagName</button>
+    <button id="btnName">getElementsByName</button>
+    <button id="btnQuery">querySelector</button>
+    <button id="btnReset" class="secundario">Reiniciar</button>
+  </nav>
+
+  <main>
+
+    <!-- FILTROS (querySelectorAll) -->
+    <section class="panel">
+      <h2>Filtrar hechiceros</h2>
+      <div class="filtros">
+        <button class="filtro activo" data-filtro="todos">Todos</button>
+        <button class="filtro" data-filtro="especial">Especial</button>
+        <button class="filtro" data-filtro="1">Grado 1</button>
+        <button class="filtro" data-filtro="2">Grado 2</button>
+        <button class="filtro" data-filtro="3">Grado 3</button>
+      </div>
+      <input type="text" name="buscar" placeholder="Buscar por nombre...">
+    </section>
+
+    <!-- PERSONAJES -->
+    <section id="personajes" class="grid">
+
+      <article class="personaje" data-grado="especial" data-nombre="satoru gojo">
+        <div class="avatar">
+          <span class="inicial">G</span>
+          <img src="img/gojo.jpg" alt="Satoru Gojo" onerror="this.remove()">
+        </div>
+        <h3>Satoru Gojo</h3>
+        <p class="tecnica">Infinito y Seis Ojos</p>
+        <span class="badge">Grado Especial</span>
+      </article>
+
+      <article class="personaje" data-grado="1" data-nombre="yuji itadori">
+        <div class="avatar">
+          <span class="inicial">Y</span>
+          <img src="img/yuji.jpg" alt="Yuji Itadori" onerror="this.remove()">
+        </div>
+        <h3>Yuji Itadori</h3>
+        <p class="tecnica">Puño Divergente</p>
+        <span class="badge">Grado 1</span>
+      </article>
+
+      <article class="personaje" data-grado="2" data-nombre="megumi fushiguro">
+        <div class="avatar">
+          <span class="inicial">M</span>
+          <img src="img/megumi.jpg" alt="Megumi Fushiguro" onerror="this.remove()">
+        </div>
+        <h3>Megumi Fushiguro</h3>
+        <p class="tecnica">Diez Sombras</p>
+        <span class="badge">Grado 2</span>
+      </article>
+
+      <article class="personaje" data-grado="3" data-nombre="nobara kugisaki">
+        <div class="avatar">
+          <span class="inicial">N</span>
+          <img src="img/nobara.jpg" alt="Nobara Kugisaki" onerror="this.remove()">
+        </div>
+        <h3>Nobara Kugisaki</h3>
+        <p class="tecnica">Muñeco de Paja</p>
+        <span class="badge">Grado 3</span>
+      </article>
+
+      <article class="personaje" data-grado="1" data-nombre="kento nanami">
+        <div class="avatar">
+          <span class="inicial">K</span>
+          <img src="img/nanami.jpg" alt="Kento Nanami" onerror="this.remove()">
+        </div>
+        <h3>Kento Nanami</h3>
+        <p class="tecnica">Proporción 7:3</p>
+        <span class="badge">Grado 1</span>
+      </article>
+
+      <article class="personaje" data-grado="2" data-nombre="maki zenin">
+        <div class="avatar">
+          <span class="inicial">M</span>
+          <img src="img/maki.jpg" alt="Maki Zenin" onerror="this.remove()">
+        </div>
+        <h3>Maki Zenin</h3>
+        <p class="tecnica">Armas malditas</p>
+        <span class="badge">Grado 2</span>
+      </article>
+
+    </section>
+
+    <!-- FORMULARIO (getElementsByName) -->
+    <form id="formulario" class="panel">
+      <h2>Registro de hechicero</h2>
+      <p>Elige tu grado:</p>
+      <div class="radios">
+        <label><input type="radio" name="grado" value="Grado 4"> Grado 4</label>
+        <label><input type="radio" name="grado" value="Grado 2"> Grado 2</label>
+        <label><input type="radio" name="grado" value="Grado 1"> Grado 1</label>
+        <label><input type="radio" name="grado" value="Grado Especial"> Grado Especial</label>
+      </div>
+      <p>Tu nombre:</p>
+      <input type="text" name="hechicero" placeholder="Escribe tu nombre">
+    </form>
+
+    <!-- RESULTADO -->
+    <div id="resultado" role="status">Presiona un botón para ver cómo trabaja cada selector.</div>
+
+  </main>
+
+  <footer>
+    <p id="contador">Hechiceros mostrados: 6</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

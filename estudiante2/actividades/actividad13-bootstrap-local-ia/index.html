@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sitio dedicado a Tame Impala: la psicodelia de Kevin Parker en colores, sonido y movimiento.">
+  <title>Tame Impala · Universo Psicodélico</title>
+
+  <!-- Tipografías (Google Fonts): Shrikhand para títulos, Space Grotesk para texto -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Space+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.8 LOCAL (archivo que ya tienes en tu carpeta css/) -->
+  <link rel="stylesheet" href="../../../assets/vendor/bootstrap/css/bootstrap.min.css">
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+  <!-- Fondo animado decorativo -->
+  <div class="fondo-psico" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+  </div>
+
+  <!-- ============ ENCABEZADO + NAVBAR (5 opciones) ============ -->
+  <header>
+    <nav class="navbar navbar-expand-lg fixed-top nav-psico" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand marca" href="#inicio">Tame Impala</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-2">
+            <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+            <li class="nav-item"><a class="nav-link" href="#universo">Universo</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+            <li class="nav-item"><a class="nav-link" href="#pie">Estudiante</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ INICIO / HERO ============ -->
+    <section id="inicio" class="hero d-flex align-items-center">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <p class="etiqueta">Perth, Australia · Psicodelia · Synth-pop</p>
+            <h1 class="titulo-hero">Tame<br>Impala</h1>
+            <p class="lead texto-hero">
+              Un solo hombre, un estudio y un universo de sintetizadores. Kevin Parker convirtió
+              guitarras envueltas en fase y bajos hipnóticos en un sonido que se siente como
+              un atardecer que no termina.
+            </p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a href="#universo" class="btn btn-psico btn-lg">Explorar los discos</a>
+              <a href="#galeria" class="btn btn-contorno btn-lg">Ver galería</a>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <aside class="tarjeta-datos" aria-label="Datos rápidos">
+              <h2 class="h5 mb-3">Datos rápidos</h2>
+              <dl class="row mb-0">
+                <dt class="col-5">Líder</dt><dd class="col-7">Kevin Parker</dd>
+                <dt class="col-5">Origen</dt><dd class="col-7">Perth, Australia</dd>
+                <dt class="col-5">Debut</dt><dd class="col-7"><time datetime="2010">2010 · Innerspeaker</time></dd>
+                <dt class="col-5">Género</dt><dd class="col-7">Rock psicodélico y synth-pop</dd>
+                <dt class="col-5">Himnos</dt><dd class="col-7">Let It Happen, The Less I Know the Better</dd>
+              </dl>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALERÍA / CAROUSEL (5 imágenes) ============ -->
+    <section id="galeria" class="seccion">
+      <div class="container">
+        <header class="text-center mb-5">
+          <h2 class="titulo-seccion">Galería de colores</h2>
+          <p class="subtitulo">Cinco postales con la paleta y la energía del universo Tame Impala.</p>
+        </header>
+
+        <div class="row justify-content-center">
+          <div class="col-12 col-xl-10">
+            <div id="carouselTame" class="carousel slide carousel-fade marco-carousel" data-bs-ride="carousel" data-bs-interval="5000">
+              <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselTame" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Imagen 1"></button>
+                <button type="button" data-bs-target="#carouselTame" data-bs-slide-to="1" aria-label="Imagen 2"></button>
+                <button type="button" data-bs-target="#carouselTame" data-bs-slide-to="2" aria-label="Imagen 3"></button>
+                <button type="button" data-bs-target="#carouselTame" data-bs-slide-to="3" aria-label="Imagen 4"></button>
+                <button type="button" data-bs-target="#carouselTame" data-bs-slide-to="4" aria-label="Imagen 5"></button>
+              </div>
+
+              <div class="carousel-inner">
+                <figure class="carousel-item active mb-0">
+                  <img src="IMAGEN1.avif"
+                       class="d-block w-100 img-carousel" alt="Atardecer morado, rosa y naranja entre nubes">
+                  <figcaption class="carousel-caption">
+                    <h3>Atardecer eterno</h3>
+                    <p>Morado, rosa y naranja: la temperatura de The Slow Rush.</p>
+                  </figcaption>
+                </figure>
+                <figure class="carousel-item mb-0">
+                  <img src="IMAGEN2.avif"
+                       class="d-block w-100 img-carousel" alt="Atardecer psicodélico de colores intensos" loading="lazy">
+                  <figcaption class="carousel-caption">
+                    <h3>Colores en trance</h3>
+                    <p>El cielo como un efecto de pedal: saturado y flotante.</p>
+                  </figcaption>
+                </figure>
+                <figure class="carousel-item mb-0">
+                  <img src="IMAGEN3.avif"
+                       class="d-block w-100 img-carousel" alt="Multitud con luces en un concierto nocturno con humo violeta" loading="lazy">
+                  <figcaption class="carousel-caption">
+                    <h3>Luces en la multitud</h3>
+                    <p>Miles de personas cantando al mismo tiempo bajo humo violeta.</p>
+                  </figcaption>
+                </figure>
+                <figure class="carousel-item mb-0">
+                  <img src="IMAGEN4.avif"
+                       class="d-block w-100 img-carousel" alt="Escenario con luces de colores de noche" loading="lazy">
+                  <figcaption class="carousel-caption">
+                    <h3>Escenario en llamas</h3>
+                    <p>Luces y láseres que acompañan cada sintetizador.</p>
+                  </figcaption>
+                </figure>
+                <figure class="carousel-item mb-0">
+                  <img src="IMAGEN5.avif"
+                       class="d-block w-100 img-carousel" alt="Sintetizador en un estudio de grabación" loading="lazy">
+                  <figcaption class="carousel-caption">
+                    <h3>El taller del sonido</h3>
+                    <p>Sintetizadores, capas y un estudio donde todo se construye a mano.</p>
+                  </figcaption>
+                </figure>
+              </div>
+
+              <button class="carousel-control-prev" type="button" data-bs-target="#carouselTame" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carouselTame" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ UNIVERSO / 6 CARDS ============ -->
+    <section id="universo" class="seccion">
+      <div class="container">
+        <header class="text-center mb-5">
+          <h2 class="titulo-seccion">El universo de Tame Impala</h2>
+          <p class="subtitulo">Seis puertas de entrada: el creador, los discos y el sonido.</p>
+        </header>
+
+        <div class="row g-4 row-cols-1 row-cols-md-2 row-cols-xl-3">
+          <div class="col">
+            <article class="card card-psico h-100 c-magenta">
+              <img src="IMAGEN6.avif"
+                   class="card-img-top" alt="Vista aérea de un río y una playa cerca de Perth" loading="lazy">
+              <div class="card-body">
+                <span class="insignia">El creador</span>
+                <h3 class="card-title">Kevin Parker</h3>
+                <p class="card-text">Compositor, cantante y productor. Desde Perth graba y mezcla casi todo él mismo, tocando cada instrumento.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="card card-psico h-100 c-naranja">
+              <img src="IMAGEN7.avif"
+                   class="card-img-top" alt="Clavijero de una guitarra marrón en primer plano" loading="lazy">
+              <div class="card-body">
+                <span class="insignia">2010</span>
+                <h3 class="card-title">Innerspeaker</h3>
+                <p class="card-text">El debut: guitarras saturadas, fase infinita y un aire de rock psicodélico de los años sesenta.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="card card-psico h-100 c-violeta">
+              <img src="IMG8.avif"
+                   class="card-img-top" alt="Tocadiscos reproduciendo un álbum" loading="lazy">
+              <div class="card-body">
+                <span class="insignia">2012</span>
+                <h3 class="card-title">Lonerism</h3>
+                <p class="card-text">Un disco sobre la soledad y la imaginación: capas de sonido, melodías pegajosas y mucha ensoñación.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="card card-psico h-100 c-rosa">
+              <img src="IMG9.avif"
+                   class="card-img-top" alt="Tocadiscos con un disco de vinilo rojo" loading="lazy">
+              <div class="card-body">
+                <span class="insignia">2015</span>
+                <h3 class="card-title">Currents</h3>
+                <p class="card-text">El giro al synth-pop y al groove: bajos profundos, sintetizadores brillantes y cambios que invitan a bailar.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="card card-psico h-100 c-amarillo">
+              <img src="IMG10.avif"
+                   class="card-img-top" alt="Horizonte de una ciudad australiana al atardecer" loading="lazy">
+              <div class="card-body">
+                <span class="insignia">2020</span>
+                <h3 class="card-title">The Slow Rush</h3>
+                <p class="card-text">Un disco sobre el paso del tiempo: texturas cálidas, ritmos de house y una luz dorada de fin de tarde.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="card card-psico h-100 c-turquesa">
+              <img src="IMG11.avif"
+                   class="card-img-top" alt="Audífonos rojos sobre una superficie oscura con luces" loading="lazy">
+              <div class="card-body">
+                <span class="insignia">El sonido</span>
+                <h3 class="card-title">Hecho para audífonos</h3>
+                <p class="card-text">Fases, reverbs y sintetizadores que se mueven de oído a oído: un sonido pensado para escucharse con calma.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO / FORMULARIO ============ -->
+    <section id="contacto" class="seccion">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8 col-xl-7">
+            <header class="text-center mb-4">
+              <h2 class="titulo-seccion">Escríbenos</h2>
+              <p class="subtitulo">¿Cuál es tu canción favorita? Cuéntanos y deja tu mensaje.</p>
+            </header>
+
+            <form id="formContacto" class="form-psico needs-validation" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="nombre" class="form-label">Nombre</label>
+                  <input type="text" class="form-control" id="nombre" placeholder="Tu nombre" minlength="3" required>
+                  <div class="invalid-feedback">Escribe tu nombre (mínimo 3 letras).</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="correo" class="form-label">Correo electrónico</label>
+                  <input type="email" class="form-control" id="correo" placeholder="tucorreo@ejemplo.com" required>
+                  <div class="invalid-feedback">Ingresa un correo válido.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="cancion" class="form-label">Canción favorita</label>
+                  <select class="form-select" id="cancion" required>
+                    <option value="" selected disabled>Elige una…</option>
+                    <option>Let It Happen</option>
+                    <option>The Less I Know the Better</option>
+                    <option>Feels Like We Only Go Backwards</option>
+                    <option>Borderline</option>
+                    <option>Eventually</option>
+                    <option>Otra</option>
+                  </select>
+                  <div class="invalid-feedback">Selecciona una opción.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="asunto" class="form-label">Asunto</label>
+                  <input type="text" class="form-control" id="asunto" placeholder="Ej. Mi disco favorito" required>
+                  <div class="invalid-feedback">Escribe un asunto.</div>
+                </div>
+                <div class="col-12">
+                  <label for="mensaje" class="form-label">Mensaje</label>
+                  <textarea class="form-control" id="mensaje" rows="4" placeholder="Cuéntanos qué sientes al escucharlos…" minlength="10" required></textarea>
+                  <div class="invalid-feedback">El mensaje debe tener al menos 10 caracteres.</div>
+                </div>
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="acepto" required>
+                    <label class="form-check-label" for="acepto">Acepto que me contacten por correo.</label>
+                    <div class="invalid-feedback">Debes aceptar para continuar.</div>
+                  </div>
+                </div>
+                <div class="col-12 d-grid">
+                  <button class="btn btn-psico btn-lg" type="submit">Enviar mensaje</button>
+                </div>
+              </div>
+            </form>
+
+            <div id="alertaEnvio" class="alert alert-success mt-4 d-none" role="alert"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIE DE PÁGINA ============ -->
+  <footer id="pie" class="pie">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h2 class="h5 marca">Tame Impala</h2>
+          <p class="small mb-0">Sitio de práctica sobre la banda de Kevin Parker, hecho con Bootstrap 5.3.8.</p>
+        </div>
+
+        <nav class="col-md-4" aria-label="Enlaces de interés">
+          <h2 class="h6 text-uppercase">Enlaces del tema</h2>
+          <ul class="list-unstyled small mb-0">
+            <li><a href="https://www.tameimpala.com" target="_blank" rel="noopener">Sitio oficial</a></li>
+            <li><a href="https://es.wikipedia.org/wiki/Tame_Impala" target="_blank" rel="noopener">Wikipedia · Tame Impala</a></li>
+            <li><a href="https://www.instagram.com/tameimpala" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://open.spotify.com/search/tame%20impala" target="_blank" rel="noopener">Spotify</a></li>
+            <li><a href="https://www.youtube.com/results?search_query=tame+impala" target="_blank" rel="noopener">YouTube</a></li>
+          </ul>
+        </nav>
+
+        <div class="col-md-4">
+          <h2 class="h6 text-uppercase">Datos del estudiante</h2>
+          <address class="small mb-0">
+            <strong>Estudiante:</strong>LIZETH ALIZON SANTILLAN VELASQUEZ<br>
+            <strong>Materia:</strong> PROGRAMACION WEB<br>
+            <strong>Docente:</strong> ING. EDWIN AGUILAR<br>
+            <strong>Institución:</strong> UNIVALLE<br>
+            <strong>Práctica 2</strong> · Bootstrap
+          </address>
+        </div>
+      </div>
+
+      <hr>
+      <p class="text-center small mb-0">
+        &copy; <span id="anio">2026</span> · Proyecto académico sin fines de lucro. Fotografías: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a>.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3.8 LOCAL (archivo que ya tienes en tu carpeta js/) -->
+  <script src="../../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <!-- JavaScript propio -->
+  <script src="js/main.js"></script>
+</body>
+</html>

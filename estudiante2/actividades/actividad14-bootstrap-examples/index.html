@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Proyecto académico: catálogo de moda inspirado en la casa Dior, hecho con Bootstrap 5.3.8.">
+  <title>Dior · Colección de Ropa</title>
+
+  <!-- Bootstrap 5.3.8 LOCAL -->
+  <link rel="stylesheet" href="../../../assets/vendor/bootstrap/css/bootstrap.min.css">
+  <!-- Estilos propios (en el mismo archivo) -->
+  <style>
+    /* =========================================================
+       Dior · estilos propios (sobre Bootstrap 5.3.8 local)
+       Paleta pastel: rosado claro, beige, crema y un toque oro rosa.
+       Tipografías del sistema (todo en local, sin descargas):
+       serif tipo Didot/Bodoni para títulos y sans limpia para texto.
+       ========================================================= */
+
+    :root {
+      --negro: #4b3f3d;        /* texto: café suave (no negro) */
+      --marfil: #fbf3ee;       /* fondo crema rosado */
+      --perla: #f0dfd6;        /* beige rosado (bordes y fondos) */
+      --rosa: #f6d5d9;         /* rosado claro */
+      --rosa-fuerte: #eab3bd;  /* rosado pastel para botones */
+      --beige: #ead9c6;
+      --gris: #8a7873;
+      --dorado: #a56a55;       /* oro rosa oscuro (legible sobre crema) */
+
+      --serif: "Bodoni MT", "Didot", "Bodoni 72", "Playfair Display", "Times New Roman", Georgia, serif;
+      --sans: "Century Gothic", "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    }
+
+    html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+
+    body {
+      font-family: var(--sans);
+      background: var(--marfil);
+      color: var(--negro);
+      letter-spacing: .01em;
+    }
+
+    /* ---------- Navbar ---------- */
+    .navbar-dior {
+      background: rgba(251, 243, 238, .94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--perla);
+    }
+    .marca {
+      font-family: var(--serif);
+      font-size: 1.9rem;
+      letter-spacing: .5em;
+      text-transform: uppercase;
+      color: var(--negro);
+      text-decoration: none;
+    }
+    .navbar-dior .navbar-brand { margin-right: 2rem; }
+    .navbar-dior .nav-link {
+      font-size: .8rem;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--negro);
+      padding: .8rem 1rem;
+      position: relative;
+    }
+    .navbar-dior .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 1rem; right: 1rem; bottom: .45rem;
+      height: 1px;
+      background: var(--dorado);
+      transform: scaleX(0);
+      transition: transform .3s ease;
+    }
+    .navbar-dior .nav-link:hover::after,
+    .navbar-dior .nav-link.active::after { transform: scaleX(1); }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      padding: 5rem 0 6rem;
+      overflow-x: clip;
+      background: linear-gradient(135deg, #fbf3ee 0%, #f8e2e4 55%, #efe0cf 100%);
+    }
+
+    .sobretitulo {
+      font-size: .75rem;
+      letter-spacing: .3em;
+      text-transform: uppercase;
+      color: var(--dorado);
+      margin-bottom: 1rem;
+    }
+    .titulo-hero {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(2.8rem, 7vw, 5.5rem);
+      line-height: 1.02;
+      letter-spacing: -.01em;
+    }
+    .titulo-hero em { font-style: italic; color: var(--gris); }
+    .texto-hero { max-width: 32rem; color: var(--gris); font-weight: 300; }
+
+    .hero-marco { position: relative; }
+    .hero-marco::before {
+      content: "";
+      position: absolute;
+      inset: 1.2rem -1.2rem -1.2rem 1.2rem;
+      border: 1px solid var(--rosa-fuerte);
+      z-index: 0;
+    }
+    .hero-img {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: clamp(380px, 60vw, 640px);
+      object-fit: cover;
+      object-position: center top;
+      background: var(--perla);
+    }
+    .hero-pie {
+      position: relative;
+      z-index: 1;
+      font-size: .72rem;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--gris);
+      padding-top: .8rem;
+    }
+
+    /* ---------- Botones ---------- */
+    .btn-dior, .btn-dior-linea {
+      border-radius: 0;
+      font-size: .78rem;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      padding: .9rem 2rem;
+      transition: all .3s ease;
+    }
+    .btn-dior { background: var(--rosa-fuerte); color: var(--negro); border: 1px solid var(--rosa-fuerte); }
+    .btn-dior:hover { background: transparent; color: var(--negro); border-color: var(--rosa-fuerte); }
+    .btn-dior-linea { background: transparent; color: var(--negro); border: 1px solid var(--rosa-fuerte); }
+    .btn-dior-linea:hover { background: var(--rosa-fuerte); color: var(--negro); }
+    .btn-sm.btn-dior-linea { padding: .5rem 1.1rem; font-size: .68rem; }
+
+    /* ---------- Secciones (estilo Album) ---------- */
+    .album { background: #fffaf7; padding: 6rem 0; border-top: 1px solid var(--perla); border-bottom: 1px solid var(--perla); }
+    .historia { padding: 6rem 0; background: linear-gradient(180deg, #fbf3ee, #f6e6df); }
+
+    .titulo-seccion {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(2rem, 4.5vw, 3.2rem);
+    }
+    .titulo-seccion::after {
+      content: "";
+      display: block;
+      width: 56px;
+      height: 1px;
+      background: var(--rosa-fuerte);
+      margin: 1.2rem auto 0;
+    }
+    .subtitulo { color: var(--gris); font-weight: 300; margin-top: 1rem; }
+
+    /* Filtros */
+    .filtros { margin-top: 1.5rem; flex-wrap: wrap; }
+    .btn-filtro {
+      border: 1px solid var(--perla);
+      border-radius: 0 !important;
+      font-size: .72rem;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--gris);
+      padding: .65rem 1.4rem;
+      background: transparent;
+    }
+    .btn-filtro:hover { color: var(--negro); border-color: var(--rosa-fuerte); }
+    .btn-filtro.active { background: var(--rosa-fuerte); color: var(--negro); border-color: var(--rosa-fuerte); }
+
+    /* ---------- Cards de producto ---------- */
+    .producto {
+      border: 0;
+      border-radius: 0;
+      background: transparent;
+    }
+    .producto-foto { position: relative; overflow: hidden; background: var(--perla); }
+    .producto .card-img-top {
+      border-radius: 0;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center top;
+      transition: transform .8s ease;
+    }
+    .producto:hover .card-img-top { transform: scale(1.06); }
+    .producto-foto { box-shadow: 0 10px 30px rgba(234, 179, 189, .35); }
+
+    .etiqueta {
+      position: absolute;
+      top: 1rem; left: 1rem;
+      background: var(--rosa);
+      color: var(--negro);
+      font-size: .65rem;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      padding: .3rem .7rem;
+    }
+    .producto .card-body { padding: 1.4rem 0 .6rem; background: transparent; }
+    .producto .card-title { font-family: var(--serif); font-weight: 400; font-size: 1.45rem; }
+    .producto .card-text { color: var(--gris); font-weight: 300; font-size: .95rem; }
+    .producto .card-footer {
+      background: transparent;
+      border-top: 1px solid var(--perla);
+      padding: 1rem 0 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .producto .card-footer small {
+      font-size: .68rem;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+
+    /* Animación al filtrar */
+    .col.oculto { display: none; }
+    .col.aparece { animation: aparecer .6s ease both; }
+    @keyframes aparecer { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+
+    /* ---------- Historia ---------- */
+    .anio {
+      font-family: var(--serif);
+      font-size: 3.4rem;
+      line-height: 1;
+      color: var(--dorado);
+      margin-bottom: .6rem;
+    }
+    .historia h3 { font-family: var(--serif); font-weight: 400; font-size: 1.5rem !important; }
+    .historia p:not(.anio) { color: var(--gris); font-weight: 300; max-width: 20rem; margin-inline: auto; }
+
+    /* ---------- Modal ---------- */
+    .modal-dior { border: 0; border-radius: 0; background: var(--marfil); overflow: hidden; }
+    .modal-foto { width: 100%; height: 100%; min-height: 320px; max-height: 520px; object-fit: cover; object-position: center top; display: block; }
+    .titulo-modal { font-family: var(--serif); font-weight: 400; font-size: 2rem; }
+    .detalle-modal {
+      font-size: .72rem;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--dorado);
+      border-top: 1px solid var(--perla);
+      padding-top: 1rem;
+    }
+
+    /* ---------- Footer ---------- */
+    .pie { background: linear-gradient(180deg, #f6d5d9, #ead9c6); color: var(--negro); padding: 4rem 0 2rem; }
+    .pie .marca { color: var(--negro); font-size: 1.6rem; }
+    .pie h2 { letter-spacing: .2em; color: var(--negro); }
+    .pie a { color: var(--dorado); text-decoration: none; font-weight: 500; }
+    .pie a:hover { color: var(--negro); text-decoration: underline; }
+    .pie li { margin-bottom: .4rem; }
+    .pie hr { border-color: rgba(75, 63, 61, .25); margin: 2.5rem 0 1.2rem; }
+    .pie address { line-height: 1.9; }
+
+    /* ---------- Responsive y accesibilidad ---------- */
+    @media (max-width: 767.98px) {
+      .hero { padding: 3rem 0 4rem; }
+      .hero-marco::before { inset: .8rem -.5rem -.8rem .5rem; }
+      .album, .historia { padding: 4rem 0; }
+      .marca { letter-spacing: .35em; font-size: 1.5rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .producto .card-img-top, .navbar-dior .nav-link::after { transition: none; }
+      .col.aparece { animation: none; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ============ ENCABEZADO / NAVBAR ============ -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-md navbar-dior" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand marca" href="#inicio">Dior</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto mb-2 mb-md-0">
+            <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#coleccion">Colección</a></li>
+            <li class="nav-item"><a class="nav-link" href="#historia">Historia</a></li>
+            <li class="nav-item"><a class="nav-link" href="#pie">Estudiante</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO (como el ejemplo Album de Bootstrap) ============ -->
+    <section id="inicio" class="hero">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 order-2 order-lg-1">
+            <p class="sobretitulo">París · Alta costura · Prêt-à-porter</p>
+            <h1 class="titulo-hero">La elegancia<br><em>hecha prenda</em></h1>
+            <p class="lead texto-hero">
+              Siluetas esculpidas, cinturas marcadas y una paleta suave de rosados, beige y crema.
+              Un recorrido por el estilo de la casa Dior a través de seis prendas y accesorios.
+            </p>
+            <p class="d-flex flex-wrap gap-3 mt-4">
+              <a href="#coleccion" class="btn btn-dior">Ver la colección</a>
+              <a href="#historia" class="btn btn-dior-linea">Conocer la historia</a>
+            </p>
+          </div>
+          <div class="col-lg-6 order-1 order-lg-2">
+            <figure class="hero-marco mb-0">
+              <img src="1.avif" class="hero-img" alt="Mujer con chaqueta blanca de corte sastre junto a un muro beige">
+              <figcaption class="hero-pie">Sastrería femenina · referencia visual</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COLECCIÓN / ALBUM (grilla de cards) ============ -->
+    <section id="coleccion" class="album">
+      <div class="container">
+        <header class="text-center mb-5">
+          <h2 class="titulo-seccion">La colección</h2>
+          <p class="subtitulo">Seis piezas para entender el estilo. Filtra por categoría.</p>
+
+          <div class="btn-group filtros" role="group" aria-label="Filtrar por categoría">
+            <button type="button" class="btn btn-filtro active" data-filtro="todo">Todo</button>
+            <button type="button" class="btn btn-filtro" data-filtro="mujer">Mujer</button>
+            <button type="button" class="btn btn-filtro" data-filtro="hombre">Hombre</button>
+            <button type="button" class="btn btn-filtro" data-filtro="accesorios">Accesorios</button>
+          </div>
+        </header>
+
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4" id="grilla">
+
+          <div class="col" data-categoria="mujer">
+            <article class="card producto h-100">
+              <div class="producto-foto">
+                <img src="2.avif" class="card-img-top" width="400" alt="Mujer con vestido blanco y negro sentada sobre un muro" loading="lazy">
+                <span class="etiqueta">Mujer</span>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Vestido de silueta New Look</h3>
+                <p class="card-text">Cintura marcada y falda con vuelo: la silueta que Christian Dior presentó en 1947 y que cambió la moda de posguerra.</p>
+              </div>
+              <div class="card-footer">
+                <button type="button" class="btn btn-sm btn-dior-linea btn-detalle"
+                        data-bs-toggle="modal" data-bs-target="#modalProducto"
+                        data-titulo="Vestido de silueta New Look"
+                        data-categoria="Mujer"
+                        data-img="img/vestido.jpg"
+                        data-texto="La línea «Corolle» de 1947, conocida como New Look, volvió a las cinturas finas, los hombros suaves y las faldas amplias. Se hizo con muchos metros de tela, algo poco común justo después de la guerra."
+                        data-detalle="Cintura entallada · Falda amplia · Blanco y negro">Ver detalle</button>
+                <small class="text-body-secondary">Alta costura</small>
+              </div>
+            </article>
+          </div>
+
+          <div class="col" data-categoria="mujer">
+            <article class="card producto h-100">
+              <div class="producto-foto">
+                <img src="3.avif" class="card-img-top"  width="400" alt="Mujer con gabardina color arena posando" loading="lazy">
+                <span class="etiqueta">Mujer</span>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Gabardina clásica</h3>
+                <p class="card-text">Cuello amplio, cinturón y tonos arena. Una prenda que sirve de día y de noche, para ir de la oficina a la cena.</p>
+              </div>
+              <div class="card-footer">
+                <button type="button" class="btn btn-sm btn-dior-linea btn-detalle"
+                        data-bs-toggle="modal" data-bs-target="#modalProducto"
+                        data-titulo="Gabardina clásica"
+                        data-categoria="Mujer"
+                        data-img="img/gabardina.jpg"
+                        data-texto="La gabardina es una de las prendas más versátiles del guardarropa. En versión de lujo destaca por la tela de algodón, el corte cuidado y el cinturón que define la cintura."
+                        data-detalle="Algodón · Cinturón · Beige arena">Ver detalle</button>
+                <small class="text-body-secondary">Prêt-à-porter</small>
+              </div>
+            </article>
+          </div>
+
+          <div class="col" data-categoria="hombre">
+            <article class="card producto h-100">
+              <div class="producto-foto">
+                <img src="4.avif" class="card-img-top"  width="400" alt="Hombre con traje marrón, chaleco y corbata" loading="lazy">
+                <span class="etiqueta">Hombre</span>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Traje de tres piezas</h3>
+                <p class="card-text">Chaqueta, chaleco y pantalón en tonos tierra. Sastrería de líneas limpias con un toque de elegancia retro.</p>
+              </div>
+              <div class="card-footer">
+                <button type="button" class="btn btn-sm btn-dior-linea btn-detalle"
+                        data-bs-toggle="modal" data-bs-target="#modalProducto"
+                        data-titulo="Traje de tres piezas"
+                        data-categoria="Hombre"
+                        data-img="img/traje-marron.jpg"
+                        data-texto="La sastrería masculina de la casa se identifica por los cortes ajustados, las telas finas y el cuidado en cada costura. El chaleco aporta un aire clásico a una silueta moderna."
+                        data-detalle="Lana · Chaleco · Marrón tierra">Ver detalle</button>
+                <small class="text-body-secondary">Sastrería</small>
+              </div>
+            </article>
+          </div>
+
+          <div class="col" data-categoria="hombre">
+            <article class="card producto h-100">
+              <div class="producto-foto">
+                <img src="5.avif" class="card-img-top"  width="400" alt="Hombre con traje verde, camisa azul y corbata verde" loading="lazy">
+                <span class="etiqueta">Hombre</span>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Sastrería en color</h3>
+                <p class="card-text">Un traje verde que rompe con el negro de siempre. Demuestra que el lujo también se atreve con el color.</p>
+              </div>
+              <div class="card-footer">
+                <button type="button" class="btn btn-sm btn-dior-linea btn-detalle"
+                        data-bs-toggle="modal" data-bs-target="#modalProducto"
+                        data-titulo="Sastrería en color"
+                        data-categoria="Hombre"
+                        data-img="img/traje-verde.jpg"
+                        data-texto="Cada temporada la moda masculina juega con paletas más atrevidas. El verde combinado con azul muestra cómo un traje formal puede tener personalidad."
+                        data-detalle="Corte slim · Camisa azul · Verde">Ver detalle</button>
+                <small class="text-body-secondary">Sastrería</small>
+              </div>
+            </article>
+          </div>
+
+          <div class="col" data-categoria="accesorios">
+            <article class="card producto h-100">
+              <div class="producto-foto">
+                <img src="6.avif" class="card-img-top"  width="400" alt="Mujer con suéter claro de punto y gafas de sol oscuras" loading="lazy">
+                <span class="etiqueta">Accesorios</span>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Punto fino y gafas de sol</h3>
+                <p class="card-text">Un suéter suave en tono crema junto a unas gafas oscuras: el look de fin de semana más sencillo y elegante.</p>
+              </div>
+              <div class="card-footer">
+                <button type="button" class="btn btn-sm btn-dior-linea btn-detalle"
+                        data-bs-toggle="modal" data-bs-target="#modalProducto"
+                        data-titulo="Punto fino y gafas de sol"
+                        data-categoria="Accesorios"
+                        data-img="img/gafas.jpg"
+                        data-texto="Las gafas de sol son uno de los accesorios clave de cualquier colección. Combinadas con una prenda de punto en colores neutros forman un conjunto discreto y sofisticado."
+                        data-detalle="Punto · Gafas oscuras · Crema">Ver detalle</button>
+                <small class="text-body-secondary">Complementos</small>
+              </div>
+            </article>
+          </div>
+
+          <div class="col" data-categoria="accesorios">
+            <article class="card producto h-100">
+              <div class="producto-foto">
+                <img src="7.avif" class="card-img-top"  width="400" alt="Bolso de cuero marrón junto a una silla" loading="lazy">
+                <span class="etiqueta">Accesorios</span>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Bolso de piel</h3>
+                <p class="card-text">Cuero suave, forma estructurada y un tono cálido. La pieza que completa cualquier conjunto.</p>
+              </div>
+              <div class="card-footer">
+                <button type="button" class="btn btn-sm btn-dior-linea btn-detalle"
+                        data-bs-toggle="modal" data-bs-target="#modalProducto"
+                        data-titulo="Bolso de piel"
+                        data-categoria="Accesorios"
+                        data-img="img/bolso.jpg"
+                        data-texto="La marroquinería es parte central de las casas de lujo: pieles seleccionadas, costuras a mano y formas pensadas para durar muchos años."
+                        data-detalle="Cuero · Forma estructurada · Marrón">Ver detalle</button>
+                <small class="text-body-secondary">Marroquinería</small>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HISTORIA ============ -->
+    <section id="historia" class="historia">
+      <div class="container">
+        <header class="text-center mb-5">
+          <h2 class="titulo-seccion">Una casa, una historia</h2>
+          <p class="subtitulo">Tres momentos para entender el nombre.</p>
+        </header>
+
+        <div class="row g-4 text-center">
+          <div class="col-md-4">
+            <p class="anio">1946</p>
+            <h3 class="h5">Nace la casa</h3>
+            <p>Christian Dior funda su casa de moda en París, con apoyo del empresario Marcel Boussac.</p>
+          </div>
+          <div class="col-md-4">
+            <p class="anio">1947</p>
+            <h3 class="h5">El New Look</h3>
+            <p>Su primera colección presenta la chaqueta «Bar» y una silueta de cintura fina y falda amplia.</p>
+          </div>
+          <div class="col-md-4">
+            <p class="anio">Hoy</p>
+            <h3 class="h5">Un símbolo del lujo</h3>
+            <p>La casa sigue vinculada a la alta costura, la sastrería, la marroquinería y los accesorios.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ MODAL DE DETALLE (se llena con JavaScript) ============ -->
+  <div class="modal fade" id="modalProducto" tabindex="-1" aria-labelledby="modalTitulo" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content modal-dior">
+        <div class="modal-body p-0">
+          <div class="row g-0">
+            <div class="col-md-6">
+              <img src="1.avif" id="modalImg" class="modal-foto" alt="">
+            </div>
+            <div class="col-md-6 p-4 p-lg-5 d-flex flex-column">
+              <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+              <p class="sobretitulo mt-3" id="modalCategoria"></p>
+              <h2 class="titulo-modal" id="modalTitulo"></h2>
+              <p id="modalTexto"></p>
+              <p class="detalle-modal mt-auto mb-0" id="modalDetalle"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ PIE DE PÁGINA ============ -->
+  <footer id="pie" class="pie">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <p class="marca h4">Dior</p>
+          <p class="small mb-0">Proyecto académico sin fines de lucro. Sitio no oficial: no pertenece a la casa Dior ni vende productos.</p>
+        </div>
+
+        <nav class="col-md-4" aria-label="Enlaces de interés">
+          <h2 class="h6 text-uppercase">Enlaces</h2>
+          <ul class="list-unstyled small mb-0">
+            <li><a href="https://www.dior.com" target="_blank" rel="noopener">Sitio oficial de Dior</a></li>
+            <li><a href="https://es.wikipedia.org/wiki/Christian_Dior" target="_blank" rel="noopener">Christian Dior · Wikipedia</a></li>
+            <li><a href="https://es.wikipedia.org/wiki/New_Look" target="_blank" rel="noopener">El New Look · Wikipedia</a></li>
+            <li><a href="https://getbootstrap.com/docs/5.3/examples/" target="_blank" rel="noopener">Ejemplos de Bootstrap</a></li>
+          </ul>
+        </nav>
+
+        <div class="col-md-4">
+          <h2 class="h6 text-uppercase">Datos del estudiante</h2>
+          <address class="small mb-0">
+            <strong>Estudiante:</strong> [Tu nombre completo]<br>
+            <strong>Materia:</strong> [Nombre de la materia]<br>
+            <strong>Docente:</strong> [Nombre del ing.]<br>
+            <strong>Práctica:</strong> Ejemplo Album · Bootstrap 5.3.8
+          </address>
+        </div>
+      </div>
+
+      <hr>
+      <p class="d-flex flex-wrap justify-content-between small mb-0">
+        <span>&copy; <span id="anio">2026</span> · Fotografías referenciales de Unsplash; no son productos oficiales de Dior.</span>
+        <a href="#inicio">Volver arriba ↑</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3.8 LOCAL -->
+  <script src="../../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <!-- JavaScript propio (en el mismo archivo) -->
+  <script>
+    /* =========================================================
+       Dior · JavaScript propio
+       ========================================================= */
+    document.addEventListener("DOMContentLoaded", () => {
+
+      // 1) Año actual en el pie
+      document.getElementById("anio").textContent = new Date().getFullYear();
+
+      // 2) Filtros de la colección (Todo / Mujer / Hombre / Accesorios)
+      const botones = document.querySelectorAll(".btn-filtro");
+      const columnas = document.querySelectorAll("#grilla .col");
+
+      botones.forEach(boton => {
+        boton.addEventListener("click", () => {
+          const filtro = boton.dataset.filtro;
+
+          botones.forEach(b => b.classList.toggle("active", b === boton));
+
+          columnas.forEach(col => {
+            const coincide = filtro === "todo" || col.dataset.categoria === filtro;
+            col.classList.toggle("oculto", !coincide);
+            col.classList.remove("aparece");
+            if (coincide) {
+              void col.offsetWidth;            // reinicia la animación
+              col.classList.add("aparece");
+            }
+          });
+        });
+      });
+
+      // 3) Modal de detalle: se llena con los data-* del botón que se presionó
+      const modal = document.getElementById("modalProducto");
+      modal.addEventListener("show.bs.modal", evento => {
+        const b = evento.relatedTarget;
+        const img = document.getElementById("modalImg");
+
+        img.src = b.dataset.img;
+        img.alt = b.dataset.titulo;
+        document.getElementById("modalTitulo").textContent = b.dataset.titulo;
+        document.getElementById("modalCategoria").textContent = b.dataset.categoria;
+        document.getElementById("modalTexto").textContent = b.dataset.texto;
+        document.getElementById("modalDetalle").textContent = b.dataset.detalle;
+      });
+
+      // 4) Marca en el menú la sección que se está viendo
+      const enlaces = document.querySelectorAll(".navbar-dior .nav-link");
+      const secciones = [...enlaces]
+        .map(a => document.querySelector(a.getAttribute("href")))
+        .filter(Boolean);
+
+      const observador = new IntersectionObserver(entradas => {
+        entradas.forEach(e => {
+          if (e.isIntersecting) {
+            enlaces.forEach(a =>
+              a.classList.toggle("active", a.getAttribute("href") === "#" + e.target.id));
+          }
+        });
+      }, { rootMargin: "-40% 0px -55% 0px" });
+      secciones.forEach(s => observador.observe(s));
+
+      // 5) Cierra el menú móvil al elegir una opción
+      const menu = document.getElementById("menu");
+      enlaces.forEach(a => a.addEventListener("click", () => {
+        if (menu.classList.contains("show")) bootstrap.Collapse.getOrCreateInstance(menu).hide();
+      }));
+    });
+  </script>
+</body>
+</html>

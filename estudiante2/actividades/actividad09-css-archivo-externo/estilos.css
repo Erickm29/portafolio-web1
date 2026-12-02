@@ -1,0 +1,54 @@
+/*aqui colocamos puro reglas CSS*/
+/*utilizamos selectores para aplicar reglas css al html*/
+#descripcion1{
+    color: #1f0915;
+    background-color: #e2adbd4f;
+    font-family: 'Courier New', Courier, monospace; /*tipo de fuente*/
+    font-size: 14px; /*tamaño del texto*/
+    font-style: italic; /*cursiva*/
+    font-weight: bold; /*negrilla*/
+}
+ 
+.titulo1{
+    color: #1f0915;
+    background-color: rgb(238, 174, 240);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+ 
+/*seleccionan los productos para aplicar diferentes reglas CSS,
+- color
+- background-color
+- font-family
+- font-size
+- font-style
+- font-weight
+*/
+ 
+ 
+#descripcion2 {
+    color: #1f0915;
+    background-color: #ffcad4;
+    font-family: 'Georgia', serif;
+    font-size: 14px;
+    font-style: normal;
+}
+ 
+#descripcion3 {
+    color: #1f0915;
+    background-color: #f1becc86;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 14px;
+    font-style: italic;
+    font-weight: 600;
+}
+#descripcion4 {
+    color: #1f0915;
+    background-color: #d6738e8e;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 14px;
+    font-style: italic;
+    font-weight: 600;
+}
+ 

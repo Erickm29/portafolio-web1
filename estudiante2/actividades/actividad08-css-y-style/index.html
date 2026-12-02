@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+ /*utilizar un selector*/
+        /*por nombre de etiqueta*/
+        table{
+            background-color: rgba(255, 241, 179, 0.353);
+        }
+        input{
+            color: rgb(155, 60, 60);
+            background-color: rgb(224, 211, 193);
+        }
+        /*seleccion por identificador*/
+        /*se define el atributo id en la etiqueta
+        y seleccionamos con el simbolo
+        #numeroid*/
+        #titulo1{
+            background-color: rgb(228, 147, 72);
+            color: blanchedalmond;
+           
+        }
+        #selector1{
+            background-color: rgba(190, 176, 95, 0.966);
+        }
+ 
+        /*selector por  clase*/
+        .noches{
+            color: darkgoldenrod;
+        }
+ 
+        .form2{
+            background-color: rgb(218, 143, 4);
+        }
+ 
+    </style>
+</head>
+<body>
+    <!--incluyendo css en html-->
+    <!--usando atributo style-->
+    <h2 style="color: rgb(247, 49, 0); background-color: rgba(153, 128, 17, 0.353);;">inclyendo css en html</h2>
+    <h3 style="color:white; background-color: rgb(206, 132, 184);">lista de poemas</h3>
+   
+   
+    <table border="1">
+        <tr>
+            <td id="selector1">
+                POEMA
+            </td>
+            <td id="selector1">
+                SELECTOR
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <p>
+                    Tus ojos son luceros, tus labios, de terciopelo, y un amor como el que siento, es imposible esconderlo.
+                </p>
+            </td>
+            <td>
+                selector por id
+                (selector 1)
+            </td>
+        </tr>
+        <tr>
+            <td class="noches">
+                Por el campo tranquilo de septiembre, del álamo amarillo alguna hoja, como una estrella rota, girando al suelo viene. Si así el alma inconsciente, Señor de las estrellas y las hojas, fuese, encendida sombra, de la vida a la muerte.
+
+            </td>
+            <td>
+                selector por clase ( por el campo)
+            </td>
+        </tr>
+    </table><br>
+ 
+ 
+    <table border="1">
+        <tr>
+            <td id="titulo1">
+                Poema 2
+            </td>
+            <td id="titulo1">
+                selector
+            </td>
+        </tr>
+    </table><br>
+ 
+ 
+    <input type="text" value="texto ejemplo"><br><br>
+    <input type="text" value="otro input"><br><br>
+ 
+<form method="post">
+    <label>introduce tu nombre:
+        <br>
+    </label>
+    <input type="text"><br>
+    <label>Contrasena</label><br>
+    <input type="password">
+ 
+</form>
+ 
+</body>
+</html>

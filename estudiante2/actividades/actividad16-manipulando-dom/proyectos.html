@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proyectos | Lizeth Santillán</title>
+  <link href="../../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/estilos.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top" id="menu">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-shield-lock"></i> Lizeth Santillán</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link " href="index.html">Datos personales</a></li>
+        <li class="nav-item"><a class="nav-link " href="perfil.html">Perfil profesional</a></li>
+        <li class="nav-item"><a class="nav-link " href="experiencia.html">Experiencia</a></li>
+        <li class="nav-item"><a class="nav-link " href="formacion.html">Formación</a></li>
+        <li class="nav-item"><a class="nav-link active" href="proyectos.html">Proyectos</a></li>
+        <li class="nav-item"><a class="nav-link " href="referencias.html">Referencias</a></li>
+      </ul>
+      <button class="btn btn-outline-light btn-sm" id="btnTema"><i class="bi bi-moon-stars"></i> Modo oscuro</button>
+    </div>
+  </div>
+</nav>
+<main class="container my-5">
+  <h1 class="mb-4">Proyectos personales y profesionales</h1>
+  <div class="row g-4" id="contenedorProyectos">
+    <div class="col-md-4 elemento-eliminable">
+      <div class="card h-100 tarjeta-proyecto">
+        <img src="assets/imagen2.jpg" class="card-img-top" alt="Proyecto 1">
+        <div class="card-body"><h5 class="card-title">Sistema de detección de intrusos</h5>
+          <p class="card-text">Laboratorio con Snort y Python que detecta escaneos de puertos y alerta en tiempo real.</p>
+          <button class="btn btn-sm btn-danger btn-eliminar">Eliminar</button></div>
+      </div>
+    </div>
+    <div class="col-md-4 elemento-eliminable">
+      <div class="card h-100 tarjeta-proyecto">
+        <img src="assets/imagen3.jpg" class="card-img-top" alt="Proyecto 2">
+        <div class="card-body"><h5 class="card-title">Auditoría web con OWASP Top 10</h5>
+          <p class="card-text">Pruebas de seguridad a una aplicación web: inyección SQL, XSS y control de acceso.</p>
+          <button class="btn btn-sm btn-danger btn-eliminar">Eliminar</button></div>
+      </div>
+    </div>
+    <div class="col-md-4 elemento-eliminable">
+      <div class="card h-100 tarjeta-proyecto">
+        <img src="assets/imagen4.jpg" class="card-img-top" alt="Proyecto 3">
+        <div class="card-body"><h5 class="card-title">Gestor de contraseñas cifrado</h5>
+          <p class="card-text">Aplicación en C++ que guarda credenciales cifradas con AES.</p>
+          <button class="btn btn-sm btn-danger btn-eliminar">Eliminar</button></div>
+      </div>
+    </div>
+  </div>
+
+  <h4 class="mt-5">Agregar proyecto</h4>
+  <form id="formProyecto" class="row g-2">
+    <div class="col-md-4"><input id="proyTitulo" class="form-control" placeholder="Título" required></div>
+    <div class="col-md-6"><input id="proyDescripcion" class="form-control" placeholder="Descripción" required></div>
+    <div class="col-md-2"><button type="submit" class="btn btn-success w-100">Agregar</button></div>
+  </form>
+</main>
+
+<footer class="text-center py-3 mt-5 bg-dark text-white">
+  <small>&copy; <span id="anio"></span> Lizeth Alizon Santillán Velásquez - Especialista en Ciberseguridad</small>
+</footer>
+<script src="../../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Datos personales | Lizeth Santillán</title>
+  <link href="../../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/estilos.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top" id="menu">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-shield-lock"></i> Lizeth Santillán</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Datos personales</a></li>
+        <li class="nav-item"><a class="nav-link " href="perfil.html">Perfil profesional</a></li>
+        <li class="nav-item"><a class="nav-link " href="experiencia.html">Experiencia</a></li>
+        <li class="nav-item"><a class="nav-link " href="formacion.html">Formación</a></li>
+        <li class="nav-item"><a class="nav-link " href="proyectos.html">Proyectos</a></li>
+        <li class="nav-item"><a class="nav-link " href="referencias.html">Referencias</a></li>
+      </ul>
+      <button class="btn btn-outline-light btn-sm" id="btnTema"><i class="bi bi-moon-stars"></i> Modo oscuro</button>
+    </div>
+  </div>
+</nav>
+<main class="container my-5">
+  <div class="row align-items-center g-4">
+    <div class="col-md-4 text-center">
+      <img src="assets/imagen1.jpg" alt="Fotografía de Lizeth Santillán" id="fotoPerfil" class="img-fluid rounded-circle foto-perfil shadow">
+    </div>
+    <div class="col-md-8">
+      <h1 id="nombre" class="display-5 fw-bold">Lizeth Alizon Santillán Velásquez</h1>
+      <h2 id="profesion" class="h4 text-primary">Ingeniera en Sistemas Informáticos | Especialista en Ciberseguridad</h2>
+      <p id="descripcionCorta" class="lead">Protejo sistemas y datos: me apasiona encontrar vulnerabilidades antes que los atacantes.</p>
+
+      <div class="btn-group mb-3" role="group">
+        <button class="btn btn-primary" id="btnCambiarTexto">Cambiar contenido</button>
+        <button class="btn btn-outline-primary" id="btnLetraMas">A+</button>
+        <button class="btn btn-outline-primary" id="btnLetraMenos">A-</button>
+      </div>
+    </div>
+  </div>
+
+  <hr class="my-5">
+  <h3 class="mb-3">Datos de contacto</h3>
+  <div class="row">
+    <div class="col-md-6">
+      <ul class="list-group">
+        <li class="list-group-item"><i class="bi bi-calendar"></i> <strong>Edad:</strong> 28 años</li>
+        <li class="list-group-item"><i class="bi bi-geo-alt"></i> <strong>Ciudad:</strong> Santa Cruz de la Sierra, Bolivia</li>
+        <li class="list-group-item"><i class="bi bi-telephone"></i> <strong>Celular:</strong> +591 60297324</li>
+        <li class="list-group-item"><i class="bi bi-envelope"></i> <strong>Correo:</strong> lizeth.santillan@email.com</li>
+      </ul>
+    </div>
+    <div class="col-md-6">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title">Mi enlace de LinkedIn</h5>
+          <a href="https://www.linkedin.com/in/lizeth-santillan" id="enlaceLinkedin" title="Ir a LinkedIn" target="_blank">Ver perfil</a>
+          <p class="mt-3 mb-1 small">Valor del atributo href: <code id="valorHref"></code></p>
+          <button class="btn btn-sm btn-success" id="btnConsultarAttr">Consultar atributo</button>
+          <button class="btn btn-sm btn-warning" id="btnModificarAttr">Modificar atributo</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="text-center py-3 mt-5 bg-dark text-white">
+  <small>&copy; <span id="anio"></span> Lizeth Alizon Santillán Velásquez - Especialista en Ciberseguridad</small>
+</footer>
+<script src="../../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

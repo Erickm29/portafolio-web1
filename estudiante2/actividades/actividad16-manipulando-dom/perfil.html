@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Perfil profesional | Lizeth Santillán</title>
+  <link href="../../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/estilos.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top" id="menu">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-shield-lock"></i> Lizeth Santillán</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link " href="index.html">Datos personales</a></li>
+        <li class="nav-item"><a class="nav-link active" href="perfil.html">Perfil profesional</a></li>
+        <li class="nav-item"><a class="nav-link " href="experiencia.html">Experiencia</a></li>
+        <li class="nav-item"><a class="nav-link " href="formacion.html">Formación</a></li>
+        <li class="nav-item"><a class="nav-link " href="proyectos.html">Proyectos</a></li>
+        <li class="nav-item"><a class="nav-link " href="referencias.html">Referencias</a></li>
+      </ul>
+      <button class="btn btn-outline-light btn-sm" id="btnTema"><i class="bi bi-moon-stars"></i> Modo oscuro</button>
+    </div>
+  </div>
+</nav>
+<main class="container my-5">
+  <h1 class="mb-4">Perfil profesional</h1>
+  <div class="row g-4">
+    <div class="col-lg-7">
+      <div class="p-4 bg-white border-start border-primary border-5 shadow-sm tarjeta">
+        <p>Ingeniera en Sistemas Informáticos con maestría en Ciberseguridad y más de 5 años de experiencia en análisis de vulnerabilidades, pruebas de penetración y monitoreo de incidentes de seguridad.</p>
+        <p>Me enfoco en proteger la información de las organizaciones, aplicando buenas prácticas como OWASP y la norma ISO 27001. Busco seguir creciendo en equipos de seguridad que enfrenten desafíos reales.</p>
+      </div>
+      <h3 class="mt-4">Habilidades</h3>
+      <input type="text" id="buscarHabilidad" class="form-control mb-2" placeholder="Escribe para filtrar habilidades...">
+      <ul class="list-group" id="listaHabilidades">
+        <li class="list-group-item">Pruebas de penetración (Pentesting)</li>
+        <li class="list-group-item">Análisis de vulnerabilidades (OWASP Top 10)</li>
+        <li class="list-group-item">Kali Linux, Nmap y Wireshark</li>
+        <li class="list-group-item">Monitoreo de incidentes (SIEM)</li>
+        <li class="list-group-item">Python y C++</li>
+        <li class="list-group-item">Desarrollo web seguro (HTML, CSS, JavaScript)</li>
+        <li class="list-group-item">Trabajo en equipo y comunicación</li>
+      </ul>
+    </div>
+    <div class="col-lg-5">
+      <h3>Nivel de dominio</h3>
+      <p class="small text-muted">Presiona el botón para animar las barras.</p>
+      <div class="mb-3">Ciberseguridad y pentesting
+        <div class="progress"><div class="progress-bar barra" data-nivel="90" style="width:0%">90%</div></div></div>
+      <div class="mb-3">Redes
+        <div class="progress"><div class="progress-bar bg-success barra" data-nivel="80" style="width:0%">80%</div></div></div>
+      <div class="mb-3">Python / C++
+        <div class="progress"><div class="progress-bar bg-warning barra" data-nivel="75" style="width:0%">75%</div></div></div>
+      <div class="mb-3">Desarrollo web
+        <div class="progress"><div class="progress-bar bg-danger barra" data-nivel="70" style="width:0%">70%</div></div></div>
+      <button class="btn btn-primary" id="btnAnimarBarras">Animar barras</button>
+      <button class="btn btn-outline-secondary" id="btnResaltar">Resaltar tarjeta</button>
+    </div>
+  </div>
+</main>
+
+<footer class="text-center py-3 mt-5 bg-dark text-white">
+  <small>&copy; <span id="anio"></span> Lizeth Alizon Santillán Velásquez - Especialista en Ciberseguridad</small>
+</footer>
+<script src="../../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

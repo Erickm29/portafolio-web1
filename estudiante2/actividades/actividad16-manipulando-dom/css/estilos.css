@@ -1,0 +1,17 @@
+/* ===== Estilos generales ===== */
+body { background-color: #f4f6f9; color: #212529; transition: background-color .3s, color .3s; }
+.foto-perfil { width: 260px; height: 260px; object-fit: cover; border: 5px solid #0d6efd; transition: border-color .3s; }
+
+/* Clases que JavaScript agrega y quita */
+.tarjeta { transition: box-shadow .3s; }
+.destacado { background-color: #fff3cd !important; box-shadow: 0 0 15px rgba(255, 193, 7, .8); }
+.fila-seleccionada { background-color: #cfe2ff !important; }
+.sombra-fuerte { box-shadow: 0 10px 25px rgba(0, 0, 0, .35) !important; transform: translateY(-5px); }
+.tarjeta-proyecto { transition: all .3s; }
+.oculto { display: none !important; }
+
+/* Modo oscuro (clase que se agrega al body) */
+body.modo-oscuro { background-color: #1e1e2f; color: #f1f1f1; }
+body.modo-oscuro .list-group-item, body.modo-oscuro .card, body.modo-oscuro .tarjeta,
+body.modo-oscuro .accordion-item, body.modo-oscuro .accordion-button { background-color: #2b2b40; color: #f1f1f1; }
+body.modo-oscuro .table { --bs-table-bg: #2b2b40; --bs-table-color: #f1f1f1; --bs-table-striped-bg: #33334d; --bs-table-striped-color: #f1f1f1; --bs-table-hover-bg: #3a3a55; --bs-table-hover-color: #fff; }
