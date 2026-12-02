@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio web grupal de Programación Web I, Universidad del Valle">
+  <title>Portafolio Web 1 | Laime · Santillan</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/estilos.css">
+</head>
+<body>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <nav class="navbar navbar-expand-md navbar-dark navbar-neon fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">&lt;PW1/&gt;</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#equipo">Equipo</a></li>
+          <li class="nav-item"><a class="nav-link" href="#curso">Curso</a></li>
+          <li class="nav-item"><a class="nav-link" href="estudiante1/index.html">Maycolt</a></li>
+          <li class="nav-item"><a class="nav-link" href="estudiante2/index.html">Lizeth</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7 reveal">
+          <span class="eyebrow">// Universidad del Valle · 2do semestre</span>
+          <h1><span class="text-gradient glitch" data-text="Portafolio Web">Portafolio Web</span><br>Programación Web I</h1>
+          <div class="typing" data-typing='["Todo lo que construimos este semestre.", "HTML5 · CSS3 · Bootstrap · JavaScript", "Git, GitHub y trabajo en equipo.", "Bienvenido a nuestro portafolio."]'></div>
+          <p class="lead mt-3">Recopilación de las actividades realizadas durante el semestre por los integrantes del grupo. Cada estudiante tiene su propia página con sus trabajos, una captura de cada uno y un botón para ver el resultado real.</p>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a class="btn btn-neon" href="#equipo">Conocer al equipo</a>
+            <a class="btn btn-ghost" href="#curso">Sobre el curso</a>
+          </div>
+        </div>
+        <div class="col-lg-5 reveal">
+          <div class="terminal">
+            <div class="bar"><span></span><span></span><span></span></div>
+            <div class="body">
+              <div><span class="p">~/portafolio-web1$</span> <span class="v">cat curso.json</span></div>
+              <div>{</div>
+              <div>&nbsp;&nbsp;<span class="k">"materia"</span>: <span class="v">"Programación Web I"</span>,</div>
+              <div>&nbsp;&nbsp;<span class="k">"docente"</span>: <span class="v">"Ing. Edwin Aguilar Verduguez"</span>,</div>
+              <div>&nbsp;&nbsp;<span class="k">"semestre"</span>: <span class="v">"2do · 2026"</span>,</div>
+              <div>&nbsp;&nbsp;<span class="k">"universidad"</span>: <span class="v">"Universidad del Valle"</span>,</div>
+              <div>&nbsp;&nbsp;<span class="k">"integrantes"</span>: <span class="v">2</span></div>
+              <div>}</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="pt-0">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-6 col-md-3 reveal"><div class="stat"><div class="num" data-count="2">2</div><div class="lbl">Integrantes</div></div></div>
+          <div class="col-6 col-md-3 reveal"><div class="stat"><div class="num" data-count="5">5</div><div class="lbl">Unidades</div></div></div>
+          <div class="col-6 col-md-3 reveal"><div class="stat"><div class="num" data-count="24">24</div><div class="lbl">Actividades publicadas</div></div></div>
+          <div class="col-6 col-md-3 reveal"><div class="stat"><div class="num" data-count="4">4</div><div class="lbl">Tecnologías</div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="equipo">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="tag">// equipo</span>Integrantes del grupo</h2>
+        <p class="muted reveal mb-5">Cada integrante es responsable de su propia página y de sus actividades.</p>
+        <div class="row g-4">
+          <div class="col-md-6 reveal">
+            <div class="tilt-wrap">
+              <article class="card-3d student-card p-4 p-lg-5">
+                <div class="glare"></div>
+                <div class="avatar">ML</div>
+                <span class="date">Estudiante 1</span>
+                <h3 class="fs-3">Maycolt Erick Laime Ugarte</h3>
+                <p>Ingeniería de Sistemas Informáticos. Actividades de HTML, CSS, Bootstrap, JavaScript y Git, ordenadas por fecha.</p>
+                <div class="mb-4"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Bootstrap</span><span class="chip">JavaScript</span><span class="chip">Git</span></div>
+                <a class="btn btn-neon lift" href="estudiante1/index.html">Ver portafolio</a>
+              </article>
+            </div>
+          </div>
+          <div class="col-md-6 reveal">
+            <div class="tilt-wrap">
+              <article class="card-3d student-card p-4 p-lg-5">
+                <div class="glare"></div>
+                <div class="avatar">LS</div>
+                <span class="date">Estudiante 2</span>
+                <h3 class="fs-3">Lizeth Alizon Santillan Velasquez</h3>
+                <p>Ingeniería de Sistemas Informáticos. Su página reúne las actividades que realizó durante el semestre.</p>
+                <div class="mb-4"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Bootstrap</span><span class="chip">JavaScript</span><span class="chip">Git</span></div>
+                <a class="btn btn-neon lift" href="estudiante2/index.html">Ver portafolio</a>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="curso">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="tag">// curso</span>Lo que aprendimos</h2>
+        <p class="muted reveal mb-5">El semestre se organizó en cinco unidades. Las actividades de cada estudiante se pueden filtrar por unidad.</p>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 reveal"><div class="stat text-start h-100"><div class="date">U1</div><h3 class="h5 mt-2">Fundamentos de la Web</h3><p class="muted mb-0">Internet, hosting, servidores y lenguajes de programación.</p></div></div>
+          <div class="col-md-6 col-lg-4 reveal"><div class="stat text-start h-100"><div class="date">U2</div><h3 class="h5 mt-2">HTML y CSS</h3><p class="muted mb-0">Estructura, tablas, formularios, selectores, modelo de cajas y diseño.</p></div></div>
+          <div class="col-md-6 col-lg-4 reveal"><div class="stat text-start h-100"><div class="date">U3</div><h3 class="h5 mt-2">Bootstrap</h3><p class="muted mb-0">Framework en local, sistema de grillas, componentes y ejemplos.</p></div></div>
+          <div class="col-md-6 col-lg-6 reveal"><div class="stat text-start h-100"><div class="date">U4</div><h3 class="h5 mt-2">JavaScript y DOM</h3><p class="muted mb-0">Selectores, manipulación del DOM, eventos y consumo de APIs.</p></div></div>
+          <div class="col-md-12 col-lg-6 reveal"><div class="stat text-start h-100"><div class="date">U5</div><h3 class="h5 mt-2">Control de versiones</h3><p class="muted mb-0">Git, GitHub, ramas, pull requests y trabajo colaborativo.</p></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <span><span class="brand">&lt;PW1/&gt;</span> Programación Web I · Universidad del Valle · 2do semestre · 2026</span>
+      <span>Docente: Ing. Edwin Aguilar Verduguez</span>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

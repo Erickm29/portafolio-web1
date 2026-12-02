@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Color, tipografía e iconografía en HTML y CSS</title>
+
+  <!-- Fuente de Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Iconos de Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    /* Colores guardados en variables */
+    :root {
+      --azul: #1d4ed8;
+      --amarillo: #facc15;
+      --gris: #f1f5f9;
+    }
+
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      background-color: var(--gris);
+      color: #222222;
+      margin: 20px;
+    }
+
+    h1 { color: var(--azul); }
+    h2 { padding-bottom: 5px; }
+
+    .caja {
+      display: inline-block;
+      width: 150px;
+      padding: 10px;
+      margin: 5px;
+      border: 1px solid #999999;
+      text-align: center;
+      background-color: white;
+    }
+
+    /* 1. COLOR: el mismo azul escrito de 4 formas */
+    .c1 { background-color: royalblue; }
+    .c2 { background-color: #4169e1; }
+    .c3 { background-color: rgb(65, 105, 225); }
+    .c4 { background-color: hsl(225, 73%, 57%); }
+    .color { height: 50px; margin-bottom: 8px; }
+
+    /* Contraste */
+    .bueno { background-color: var(--azul); color: white; padding: 10px; }
+    .malo  { background-color: white; color: #cccccc; padding: 10px; }
+
+    /* 2. TIPOGRAFIA */
+    .serif  { font-family: Georgia, serif; }
+    .sans   { font-family: Arial, sans-serif; }
+    .mono   { font-family: "Courier New", monospace; }
+    .negrita { font-weight: 700; }
+    .cursiva { font-style: italic; }
+    .mayusculas { text-transform: uppercase; letter-spacing: 3px; }
+
+    /* 3. ICONOGRAFIA */
+    .icono { font-size: 30px; color: var(--azul); }
+    svg { width: 30px; height: 30px; fill: green; }
+    .boton {
+      background-color: var(--azul);
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .boton:hover { background-color: var(--amarillo); color: black; }
+  </style>
+</head>
+<body>
+
+  <h1>Color, tipografía e iconografía en HTML y CSS</h1>
+
+  <!-- ========== 1. COLOR ========== -->
+  <h2>1. Color</h2>
+  <p>El mismo azul escrito de cuatro formas distintas:</p>
+  <div class="caja"><div class="color c1"></div>royalblue</div>
+  <div class="caja"><div class="color c2"></div>#4169e1</div>
+  <div class="caja"><div class="color c3"></div>rgb(65, 105, 225)</div>
+  <div class="caja"><div class="color c4"></div>hsl(225, 73%, 57%)</div>
+
+  <p>Contraste entre el texto y el fondo:</p>
+  <div class="bueno">Buen contraste (6.7:1): se lee bien.</div>
+  <div class="malo">Mal contraste (1.61:1): casi no se lee.</div>
+
+  <!-- ========== 2. TIPOGRAFIA ========== -->
+  <h2>2. Tipografía</h2>
+  <p>Este texto usa la fuente Poppins de Google Fonts.</p>
+  <p class="serif">Familia serif (con serifas): Georgia</p>
+  <p class="sans">Familia sans-serif (sin serifas): Arial</p>
+  <p class="mono">Familia monospace (ancho fijo): Courier New</p>
+  <p class="negrita">Texto en negrita (font-weight: 700)</p>
+  <p class="cursiva">Texto en cursiva (font-style: italic)</p>
+  <p class="mayusculas">Texto en mayúsculas con espacio entre letras</p>
+
+  <!-- ========== 3. ICONOGRAFIA ========== -->
+  <h2>3. Iconografía</h2>
+
+  <p>Iconos de Font Awesome:</p>
+  <i class="fa-solid fa-house icono"></i>
+  <i class="fa-solid fa-user icono"></i>
+  <i class="fa-solid fa-envelope icono"></i>
+  <i class="fa-brands fa-github icono"></i>
+
+  <p>Icono SVG (dibujado en el mismo HTML):</p>
+  <svg viewBox="0 0 24 24">
+    <path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/>
+  </svg>
+
+  <p>Caracteres Unicode: &#9733; &#10004; &#9993; &#9881;</p>
+
+  <p>Iconos dentro de un botón:</p>
+  <button class="boton"><i class="fa-solid fa-download"></i> Descargar</button>
+
+</body>
+</html>

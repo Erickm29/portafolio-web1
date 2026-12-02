@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--tablas, table, tr(fila) td (celda)-->
+    <table border="1">
+        <!--crear fila-->
+        <!--unir celdas con colspan y rowspan-->
+        <h2>Ejemplos de tablas y formularios</h2>
+        <tr>
+            <td colspan="3">A</td>
+        </tr>
+        <tr>
+            <td rowspan="2">D</td>
+            <td>E</td>
+            <td>F</td>
+        </tr>
+        <tr>
+            <td>G</td>
+            <td>H</td>
+        </tr>
+    </table>
+    <table border="1">
+        <tr>
+            <td>TITULO</td>
+        </tr>
+        <tr>
+            <td>
+                MENU
+            </td>
+        </tr>
+    </table>
+
+    <!--formularios-->
+    <!--action: define donde se envia la informacion-->
+    <!--method: define que metodo se utilizara para enviar
+    informacion (get,post,put patch, delete)-->
+    <form action="../../../../Working%20files/Maycolt%20Erick%20Laime%20Ugarte/U2%20-%20PRACTICA%20TABLE%20-%20FORMS/registra.php" method="post">
+    <label for="nombre">Nombre:</label><br>
+    <input type="text"><br>
+
+    <label for="">Hoja de vida</label><br>
+    <textarea name="" id="" ></textarea><br>
+
+    <label for="">Universidad</label><br>
+    <select name="" id="">
+            <option value="">UNIVALLE</option>
+            <option value="">UPSA</option>
+            <option value="">UNIFRANZ</option>
+    </select><br><br>
+
+    <!--Tipos de inputs-->
+    <label for="">Contraseña:</label><br>
+    <input type="password" ><br><br>
+    <label for="">Escriba su correo:</label><br>
+    <input type="email"><br><br>
+
+    <input type="reset" value="Nuevo registro">
+    <input type="submit" value="Enviar registro">
+
+</form>
+</body>
+</html>

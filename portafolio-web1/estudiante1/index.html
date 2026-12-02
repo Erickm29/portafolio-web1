@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Actividades de Programación Web I de Maycolt Erick Laime Ugarte">
+  <title>Maycolt Erick Laime Ugarte | Portafolio Web 1</title>
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../assets/css/estilos.css">
+</head>
+<body>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="grid-overlay" aria-hidden="true"></div>
+  <nav class="navbar navbar-expand-md navbar-dark navbar-neon fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="../index.html">&lt;PW1/&gt;</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link active" href="../estudiante1/index.html">Maycolt</a></li>
+        <li class="nav-item"><a class="nav-link" href="../estudiante2/index.html">Lizeth</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" style="min-height:70vh">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7 reveal">
+          <span class="eyebrow">// Estudiante 1</span>
+          <h1><span class="text-gradient">Maycolt Erick</span><br>Laime Ugarte</h1>
+          <div class="typing" data-typing='["Estudiante de Ingeniería de Sistemas", "HTML · CSS · Bootstrap · JavaScript", "Git & GitHub", "24 actividades del semestre"]'></div>
+          <p class="lead mt-3">Estas son mis actividades de Programación Web I, ordenadas por fecha de entrega. Cada tarjeta tiene una descripción, una captura y un botón de vista previa que abre el trabajo real.</p>
+          <a class="btn btn-neon mt-2" href="#actividades">Ver actividades</a>
+        </div>
+        <div class="col-lg-5 reveal">
+          <div class="terminal">
+            <div class="bar"><span></span><span></span><span></span></div>
+            <div class="body">
+              <div><span class="p">$</span> <span class="k">estudiante</span> <span class="v">Maycolt Erick Laime Ugarte</span></div>
+              <div><span class="p">$</span> <span class="k">carrera</span> <span class="v">Ing. de Sistemas Informáticos</span></div>
+              <div><span class="p">$</span> <span class="k">materia</span> <span class="v">Programación Web I</span></div>
+              <div><span class="p">$</span> <span class="k">github</span> <a href="https://github.com/Erickm29" target="_blank" rel="noopener">@Erickm29</a></div>
+              <div><span class="p">$</span> <span class="k">actividades</span> <span class="v">24 (12 sitios web)</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="actividades" class="pt-0">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="tag">// línea de tiempo</span>Actividades del semestre</h2>
+        <div class="filters my-4 reveal">
+          <button class="btn-filter active" data-filter="all">Todas</button><button class="btn-filter" data-filter="U1">U1</button><button class="btn-filter" data-filter="U2">U2</button><button class="btn-filter" data-filter="U3">U3</button><button class="btn-filter" data-filter="U4">U4</button><button class="btn-filter" data-filter="U5">U5</button>
+        </div>
+        <div class="row g-4">
+        <div class="col-12"><div class="month-label" data-month="08">agosto 2026</div></div>
+        <div class="col-12 col-sm-6 col-lg-4 activity-item reveal" data-unit="U1" data-month="08">
+          <div class="tilt-wrap">
+            <article class="card-3d">
+              <div class="glare"></div>
+              <div class="thumb">
+                <img src="actividades/actividad01-internet-y-web/img/captura.png" alt="Captura de pantalla de Internet y la Web" loading="lazy">
+                <span class="badge-num">#01</span>
+                <span class="badge-type doc">Documento</span>
+              </div>
+              <div class="content">
+                <span class="date">10 de agosto de 2026 · U1</span>
+                <h3>Internet y la Web</h3>
+                <p>Investigación sobre cómo funciona Internet: búsqueda de 15 sitios web populares y obtención de su dirección IP con comandos de red.</p>
+                <div class="mb-3"><span class="chip">Internet</span><span class="chip">DNS</span><span class="chip">IP</span></div>
+                <div class="d-flex flex-wrap gap-2 lift">
+                  <a class="btn btn-neon btn-sm" href="actividades/actividad01-internet-y-web/index.html" target="_blank" rel="noopener">Vista previa</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4 activity-item reveal" data-unit="U1" data-month="08">
+          <div class="tilt-wrap">
+            <article class="card-3d">
+              <div class="glare"></div>
+              <div class="thumb">
+                <img src="actividades/actividad02-tipos-de-hosting/img/captura.png" alt="Captura de pantalla de Tipos de hosting: VPS y Cloud" loading="lazy">
+                <span class="badge-num">#02</span>
+                <span class="badge-type doc">Documento</span>
+              </div>
+              <div class="content">
+                <span class="date">13 de agosto de 2026 · U1</span>
+                <h3>Tipos de hosting: VPS y Cloud</h3>
+                <p>Informe grupal e infografía sobre hosting VPS y Cloud Hosting: características, ventajas, desventajas, proveedores y precios.</p>
+                <div class="mb-3"><span class="chip">Hosting</span><span class="chip">VPS</span><span class="chip">Cloud</span></div>
+                <div class="d-flex flex-wrap gap-2 lift">
+                  <a class="btn btn-neon btn-sm" href="actividades/actividad02-tipos-de-hosting/index.html" target="_blank" rel="noopener">Vista previa</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4 activity-item reveal" data-unit="U1" data-month="08">
+          <div class="tilt-wrap">
+            <article class="card-3d">
+              <div class="glare"></div>
+              <div class="thumb">
+                <img src="actividades/actividad03-lenguajes-de-programacion/img/captura.png" alt="Captura de pantalla de Lenguajes de programación backend" loading="lazy">
+                <span class="badge-num">#03</span>
+                <span class="badge-type doc">Documento</span>
+              </div>
+              <div class="content">
+                <span class="date">21 de agosto de 2026 · U1</span>
+                <h3>Lenguajes de programación backend</h3>
+                <p>Investigación sobre lenguajes del lado del servidor: características, ventajas, desventajas y ejemplos de código de cada uno.</p>
+                <div class="mb-3"><span class="chip">Backend</span><span class="chip">Investigación</span></div>
+                <div class="d-flex flex-wrap gap-2 lift">
+                  <a class="btn btn-neon btn-sm" href="actividades/actividad03-lenguajes-de-programacion/index.html" target="_blank" rel="noopener">Vista previa</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4 activity-item reveal" data-unit="U1" data-month="08">
+          <div class="tilt-wrap">
+            <article class="card-3d">
+              <div class="glare"></div>
+              <div class="thumb">
+                <img src="actividades/actividad04-tipos-de-servidores/img/captura.png" alt="Captura de pantalla de Servidores de autenticación" loading="lazy">
+                <span class="badge-num">#04</span>
+                <span class="badge-type doc">Documento</span>
+              </div>
+              <div class="content">
+                <span class="date">24 de agosto de 2026 · U1</span>
+                <h3>Servidores de autenticación</h3>
+                <p>Informe técnico y diapositivas de exposición sobre servidores de autenticación: protocolos, software, seguridad y casos reales.</p>
+                <div class="mb-3"><span class="chip">Servidores</span><span class="chip">Seguridad</span><span class="chip">Exposición</span></div>
+                <div class="d-flex flex-wrap gap-2 lift">
+                  <a class="btn btn-neon btn-sm" href="actividades/actividad04-tipos-de-servidores/index.html" target="_blank" rel="noopener">Vista previa</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4 activity-item reveal" data-unit="U2" data-month="08">
+          <div class="tilt-wrap">
+            <article class="card-3d">
+              <div class="glare"></div>
+              <div class="thumb">
+                <img src="actividades/actividad05-html-practica-1/img/captura.png" alt="Captura de pantalla de Práctica HTML 1" loading="lazy">
+                <span class="badge-num">#05</span>
+                <span class="badge-type">Sitio web</span>
+              </div>
+              <div class="content">
+                <span class="date">31 de agosto de 2026 · U2</span>
+                <h3>Práctica HTML 1</h3>
+                <p>Primera página en HTML puro: títulos, párrafos, listas, imágenes locales y enlaces a otros sitios.</p>
+                <div class="mb-3"><span class="chip">HTML</span><span class="chip">Listas</span><span class="chip">Imágenes</span><span class="chip">Enlaces</span></div>
+                <div class="d-flex flex-wrap gap-2 lift">
+                  <a class="btn btn-neon btn-sm" href="actividades/actividad05-html-practica-1/index.html" target="_blank" rel="noopener">Vista previa</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="col-12"><div class="month-label" data-month="09">septiembre 2026</div></div>
+        <div class="col-12 col-sm-6 col-lg-4 activity-item reveal" data-unit="U1" data-month="09">
+          <div class="tilt-wrap">
+            <article class="card-3d">
+              <div class="glare"></div>
+              <div class="thumb">
+                <img src="actividades/actividad06-resolucion-de-cuestionarios/img/captura.png" alt="Captura de pantalla de Resolución de cuestionarios" loading="lazy">
+                <span class="badge-num">#06</span>
+                <span class="badge-type doc">Documento</span>
+              </div>
+              <div class="content">
+                <span class="date">3 de septiembre de 2026 · U1</span>
+                <h3>Resolución de cuestionarios</h3>
+                <p>Compendio con las respuestas a los cuestionarios de las exposiciones: clúster, bases de datos, correo, DHCP, proxy, FTP, VPN y más.</p>
+                <div class="mb-3"><span class="chip">Servidores</span><span class="chip">Cuestionarios</span></div>
+                <div class="d-flex flex-wrap gap-2 lift">
+                  <a class="btn btn-neon btn-sm" href="actividades/actividad06-resolucion-de-cuestionarios/index.html" target="_blank" rel="noopener">Vista previa</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4 activity-item reveal" data-unit="U2" data-month="09">
+          <div class="tilt-wrap">
+            <article class="card-3d">
+              <div class="glare"></div>
+              <div class="thumb">
+                <img src="actividades/actividad07-tablas-formularios/img/captura.png" alt="Captura de pantalla de Práctica de tablas y formularios" loading="lazy">
+                <span class="badge-num">#07</span>
+                <span class="badge-type">Sitio web</span>
+              </div>
+              <div class="content">
+                <span class="date">11 de septiembre de 2026 · U2</span>
+                <h3>Práctica de tablas y formularios</h3>
+                <p>Página con tablas HTML y un formulario con distintos tipos de input, select y botones de envío y reinicio.</p>
+                <div class="mb-3"><span class="chip">HTML</span><span class="chip">Tablas</span><span class="chip">Formularios</span></div>
+                <div class="d-flex flex-wrap gap-2 lift">
+                  <a class="btn btn-neon btn-sm" href="actividades/actividad07-tablas-formularios/index.html" target="_blank" rel="noopener">Vista previa</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4 activity-item reveal" data-unit="U2" data-month="09">
+          <div class="tilt-wrap">
+            <article class="card-3d">
+              <div class="glare"></div>
+              <div class="thumb">
+                <img src="actividades/actividad08-auditoria-html/img/captura.png" alt="Captura de pantalla de Auditoría HTML" loading="lazy">
+                <span class="badge-num">#08</span>
+                <span class="badge-type doc">Documento</span>
+              </div>
+              <div class="content">
+                <span class="date">14 de septiembre de 2026 · U2</span>
+                <h3>Auditoría HTML</h3>
+                <p>Bitácora técnica: inspección de un sitio real con las herramientas de desarrollador e inventario de sus etiquetas HTML.</p>
+                <div class="mb-3"><span class="chip">HTML</span><span class="chip">DevTools</span><span class="chip">Semántica</span></div>
+                <div class="d-flex flex-wrap gap-2 lift">
+                  <a class="btn btn-neon btn-sm" href="actividades/actividad08-auditoria-html/index.html" target="_blank" rel="noopener">Vista previa</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4 activity-item reveal" data-unit="U2" data-month="09">
+          <div class="tilt-wrap">
+            <article class="card-3d">
+              <div class="glare"></div>
+              <div class="thumb">
+                <img src="actividades/actividad09-css-y-style/img/captura.png" alt="Captura de pantalla de CSS y estilos" loading="lazy">
+                <span class="badge-num">#09</span>
+                <span class="badge-type">Sitio web</span>
+              </div>
+              <div class="content">
+                <span class="date">14 de septiembre de 2026 · U2</span>
+                <h3>CSS y estilos</h3>
+                <p>Formulario con dos tipos de input y un textarea, estilizados con CSS usando selectores por nombre de etiqueta.</p>
+                <div class="mb-3"><span class="chip">CSS</span><span class="chip">Selectores</span></div>
+                <div class="d-flex flex-wrap gap-2 lift">
+                  <a class="btn btn-neon btn-sm" href="actividades/actividad09-css-y-style/index.html" target="_blank" rel="noopener">Vista previa</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4 activity-item reveal" data-unit="U2" data-month="09">
+          <div class="tilt-wrap">
+            <article class="card-3d">
+              <div class="glare"></div>
+              <div class="thumb">
+                <img src="actividades/actividad10-css-archivo-externo/img/captura.png" alt="Captura de pantalla de CSS en archivo externo" loading="lazy">
+                <span class="badge-num">#10</span>
+                <span class="badge-type">Sitio web</span>
+              </div>
+              <div class="content">
+                <span class="date">17 de septiembre de 2026 · U2</span>
+                <h3>CSS en archivo externo</h3>
+                <p>Tabla de cinco productos con estilos en una hoja CSS externa: color, fondo, fuente, tamaño y peso por id y clase.</p>
+                <div class="mb-3"><span class="chip">CSS externo</span><span class="chip">id</span><span class="chip">class</span></div>
+                <div class="d-flex flex-wrap gap-2 lift">
+                  <a class="btn btn-neon btn-sm" href="actividades/actividad10-css-archivo-externo/index.html" target="_blank" rel="noopener">Vista previa</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4 activity-item reveal" data-unit="U2" data-month="09">
+          <div class="tilt-wrap">
+            <article class="card-3d">
+              <div class="glare"></div>
+              <div class="thumb">
+                <img src="actividades/actividad11-modelo-de-cajas/img/captura.png" alt="Captura de pantalla de Modelo de cajas" loading="lazy">
+                <span class="badge-num">#11</span>
+                <span class="badge-type">Sitio web</span>
+              </div>
+              <div class="content">
+                <span class="date">18 de septiembre de 2026 · U2</span>
+                <h3>Modelo de cajas</h3>
+                <p>Ejemplos del modelo de cajas de CSS: margin, border, padding y contenido aplicados a una ficha biográfica.</p>
+                <div class="mb-3"><span class="chip">CSS</span><span class="chip">Box model</span></div>
+                <div class="d-flex flex-wrap gap-2 lift">
+                  <a class="btn btn-neon btn-sm" href="actividades/actividad11-modelo-de-cajas/index.html" target="_blank" rel="noopener">Vista previa</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4 activity-item reveal" data-unit="U2" data-month="09">
+          <div class="tilt-wrap">
+            <article class="card-3d">
+              <div class="glare"></div>
+              <div class="thumb">
+                <img src="actividades/actividad12-color-tipografia-iconografia/img/captura.png" alt="Captura de pantalla de Color, tipografía e iconografía" loading="lazy">
+                <span class="badge-num">#12</span>
+                <span class="badge-type">Sitio web</span>
+              </div>
+              <div class="content">
+                <span class="date">23 de septiembre de 2026 · U2</span>
+                <h3>Color, tipografía e iconografía</h3>
+                <p>Investigación y ejemplos en HTML/CSS sobre el uso del color, las fuentes tipográficas y los íconos en una página web.</p>
+                <div class="mb-3"><span class="chip">CSS</span><span class="chip">Diseño</span><span class="chip">Iconos</span></div>
+                <div class="d-flex flex-wrap gap-2 lift">
+                  <a class="btn btn-neon btn-sm" href="actividades/actividad12-color-tipografia-iconografia/index.html" target="_blank" rel="noopener">Vista previa</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="col-12"><div class="month-label" data-month="10">octubre 2026</div></div>
+        <div class="col-12 col-sm-6 col-lg-4 activity-item reveal" data-unit="U3" data-month="10">
+          <div class="tilt-wrap">
+            <article class="card-3d">
+              <div class="glare"></div>
+              <div class="thumb">
+                <img src="actividades/actividad13-bootstrap-1/img/captura.png" alt="Captura de pantalla de Bootstrap 1" loading="lazy">
+                <span class="badge-num">#13</span>
+                <span class="badge-type">Sitio web</span>
+              </div>
+              <div class="content">
+                <span class="date">9 de octubre de 2026 · U3</span>
+                <h3>Bootstrap 1</h3>
+                <p>Primera página con Bootstrap 5: barra de navegación, carrusel y tarjetas usando las clases del framework.</p>
+                <div class="mb-3"><span class="chip">Bootstrap</span><span class="chip">Navbar</span><span class="chip">Cards</span></div>
+                <div class="d-flex flex-wrap gap-2 lift">
+                  <a class="btn btn-neon btn-sm" href="actividades/actividad13-bootstrap-1/index.html" target="_blank" rel="noopener">Vista previa</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4 activity-item reveal" data-unit="U3" data-month="10">
+          <div class="tilt-wrap">
+            <article class="card-3d">
+              <div class="glare"></div>
+              <div class="thumb">
+                <img src="actividades/actividad14-bootstrap-local-ia/img/captura.png" alt="Captura de pantalla de Bootstrap en local con IA" loading="lazy">
+                <span class="badge-num">#14</span>
+                <span class="badge-type">Sitio web</span>
+              </div>
+              <div class="content">
+                <span class="date">12 de octubre de 2026 · U3</span>
+                <h3>Bootstrap en local con IA</h3>
+                <p>Sitio &quot;Geo Salvaje&quot; sobre grandes felinos con Bootstrap 5.3.8 en local: navbar, carrusel, 6 cards, formulario y footer.</p>
+                <div class="mb-3"><span class="chip">Bootstrap local</span><span class="chip">Grid</span><span class="chip">Semántica</span></div>
+                <div class="d-flex flex-wrap gap-2 lift">
+                  <a class="btn btn-neon btn-sm" href="actividades/actividad14-bootstrap-local-ia/index.html" target="_blank" rel="noopener">Vista previa</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4 activity-item reveal" data-unit="U3" data-month="10">
+          <div class="tilt-wrap">
+            <article class="card-3d">
+              <div class="glare"></div>
+              <div class="thumb">
+                <img src="actividades/actividad15-bootstrap-examples/img/captura.png" alt="Captura de pantalla de Bootstrap examples: álbum" loading="lazy">
+                <span class="badge-num">#15</span>
+                <span class="badge-type">Sitio web</span>
+              </div>
+              <div class="content">
+                <span class="date">15 de octubre de 2026 · U3</span>
+                <h3>Bootstrap examples: álbum</h3>
+                <p>Adaptación del ejemplo &quot;Album&quot; de Bootstrap a un álbum turístico de Barcelona, con todos los recursos en local.</p>
+                <div class="mb-3"><span class="chip">Bootstrap</span><span class="chip">Album</span><span class="chip">Responsive</span></div>
+                <div class="d-flex flex-wrap gap-2 lift">
+                  <a class="btn btn-neon btn-sm" href="actividades/actividad15-bootstrap-examples/index.html" target="_blank" rel="noopener">Vista previa</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4 activity-item reveal" data-unit="U3" data-month="10">
+          <div class="tilt-wrap">
+            <article class="card-3d">
+              <div class="glare"></div>
+              <div class="thumb">
+                <img src="actividades/actividad16-infografia-bootstrap/img/captura.png" alt="Captura de pantalla de Infografía de Bootstrap" loading="lazy">
+                <span class="badge-num">#16</span>
+                <span class="badge-type doc">Documento</span>
+              </div>
+              <div class="content">
+                <span class="date">16 de octubre de 2026 · U3</span>
+                <h3>Infografía de Bootstrap</h3>
+                <p>Infografía hecha en Canva: cómo usar Bootstrap por CDN o en local, sistema de grillas, breakpoints y componentes.</p>
+                <div class="mb-3"><span class="chip">Bootstrap</span><span class="chip">Infografía</span><span class="chip">Canva</span></div>
+                <div class="d-flex flex-wrap gap-2 lift">
+                  <a class="btn btn-neon btn-sm" href="actividades/actividad16-infografia-bootstrap/index.html" target="_blank" rel="noopener">Vista previa</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4 activity-item reveal" data-unit="U4" data-month="10">
+          <div class="tilt-wrap">
+            <article class="card-3d">
+              <div class="glare"></div>
+              <div class="thumb">
+                <img src="actividades/actividad17-selectores-js/img/captura.png" alt="Captura de pantalla de Selectores en JavaScript" loading="lazy">
+                <span class="badge-num">#17</span>
+                <span class="badge-type">Sitio web</span>
+              </div>
+              <div class="content">
+                <span class="date">23 de octubre de 2026 · U4</span>
+                <h3>Selectores en JavaScript</h3>
+                <p>&quot;AquaFicha&quot;: catálogo de animales acuáticos que usa getElementById, getElementsByClassName, ByTagName y ByName.</p>
+                <div class="mb-3"><span class="chip">JavaScript</span><span class="chip">DOM</span><span class="chip">Selectores</span></div>
+                <div class="d-flex flex-wrap gap-2 lift">
+                  <a class="btn btn-neon btn-sm" href="actividades/actividad17-selectores-js/index.html" target="_blank" rel="noopener">Vista previa</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="col-12"><div class="month-label" data-month="11">noviembre 2026</div></div>
+        <div class="col-12 col-sm-6 col-lg-4 activity-item reveal" data-unit="U4" data-month="11">
+          <div class="tilt-wrap">
+            <article class="card-3d">
+              <div class="glare"></div>
+              <div class="thumb">
+                <img src="actividades/actividad18-manipulando-dom/img/captura.png" alt="Captura de pantalla de Manipulando el DOM" loading="lazy">
+                <span class="badge-num">#18</span>
+                <span class="badge-type">Sitio web</span>
+              </div>
+              <div class="content">
+                <span class="date">5 de noviembre de 2026 · U4</span>
+                <h3>Manipulando el DOM</h3>
+                <p>Sitio de perfil profesional de varias páginas: JavaScript cambia contenido, estilos y clases, y maneja eventos.</p>
+                <div class="mb-3"><span class="chip">JavaScript</span><span class="chip">DOM</span><span class="chip">Eventos</span><span class="chip">Bootstrap</span></div>
+                <div class="d-flex flex-wrap gap-2 lift">
+                  <a class="btn btn-neon btn-sm" href="actividades/actividad18-manipulando-dom/index.html" target="_blank" rel="noopener">Vista previa</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4 activity-item reveal" data-unit="U4" data-month="11">
+          <div class="tilt-wrap">
+            <article class="card-3d">
+              <div class="glare"></div>
+              <div class="thumb">
+                <img src="actividades/actividad19-mapas-mentales-apis/img/captura.png" alt="Captura de pantalla de Mapas mentales: consumo de APIs" loading="lazy">
+                <span class="badge-num">#19</span>
+                <span class="badge-type doc">Documento</span>
+              </div>
+              <div class="content">
+                <span class="date">9 de noviembre de 2026 · U4</span>
+                <h3>Mapas mentales: consumo de APIs</h3>
+                <p>Mapas mentales a mano sobre API REST, ciclo request/response, JSON, fetch con async/await, verbos y códigos HTTP.</p>
+                <div class="mb-3"><span class="chip">API REST</span><span class="chip">JSON</span><span class="chip">Fetch</span></div>
+                <div class="d-flex flex-wrap gap-2 lift">
+                  <a class="btn btn-neon btn-sm" href="actividades/actividad19-mapas-mentales-apis/index.html" target="_blank" rel="noopener">Vista previa</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4 activity-item reveal" data-unit="U5" data-month="11">
+          <div class="tilt-wrap">
+            <article class="card-3d">
+              <div class="glare"></div>
+              <div class="thumb">
+                <img src="actividades/actividad20-control-de-versiones/img/captura.png" alt="Captura de pantalla de Sistemas de control de versiones" loading="lazy">
+                <span class="badge-num">#20</span>
+                <span class="badge-type doc">Documento</span>
+              </div>
+              <div class="content">
+                <span class="date">16 de noviembre de 2026 · U5</span>
+                <h3>Sistemas de control de versiones</h3>
+                <p>Creación de cuentas en GitHub y GitLab, y una infografía de Git: qué es, comandos básicos y trabajo en equipo.</p>
+                <div class="mb-3"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">GitLab</span></div>
+                <div class="d-flex flex-wrap gap-2 lift">
+                  <a class="btn btn-neon btn-sm" href="actividades/actividad20-control-de-versiones/index.html" target="_blank" rel="noopener">Vista previa</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4 activity-item reveal" data-unit="U5" data-month="11">
+          <div class="tilt-wrap">
+            <article class="card-3d">
+              <div class="glare"></div>
+              <div class="thumb">
+                <img src="actividades/actividad21-repositorio-github/img/captura.png" alt="Captura de pantalla de Repositorio en GitHub" loading="lazy">
+                <span class="badge-num">#21</span>
+                <span class="badge-type doc">Documento</span>
+              </div>
+              <div class="content">
+                <span class="date">20 de noviembre de 2026 · U5</span>
+                <h3>Repositorio en GitHub</h3>
+                <p>Se inicializó Git en el proyecto &quot;Manipulando el DOM&quot;, se hicieron commits y se subió a un repositorio público.</p>
+                <div class="mb-3"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Commits</span></div>
+                <div class="d-flex flex-wrap gap-2 lift">
+                  <a class="btn btn-neon btn-sm" href="actividades/actividad21-repositorio-github/index.html" target="_blank" rel="noopener">Vista previa</a>
+              <a class="btn btn-ghost btn-sm" href="https://github.com/Erickm29/PortafolioProfesionalLaimeMaycolt" target="_blank" rel="noopener">GitHub</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4 activity-item reveal" data-unit="U5" data-month="11">
+          <div class="tilt-wrap">
+            <article class="card-3d">
+              <div class="glare"></div>
+              <div class="thumb">
+                <img src="actividades/actividad22-trabajo-colaborativo/img/captura.png" alt="Captura de pantalla de Trabajo colaborativo: Patitas Felices" loading="lazy">
+                <span class="badge-num">#22</span>
+                <span class="badge-type">Sitio web</span>
+              </div>
+              <div class="content">
+                <span class="date">23 de noviembre de 2026 · U5</span>
+                <h3>Trabajo colaborativo: Patitas Felices</h3>
+                <p>Sitio de servicios para mascotas hecho en pareja con ramas, pull requests y merge en GitHub (guardería y spa).</p>
+                <div class="mb-3"><span class="chip">Git</span><span class="chip">Ramas</span><span class="chip">Pull request</span></div>
+                <div class="d-flex flex-wrap gap-2 lift">
+                  <a class="btn btn-neon btn-sm" href="actividades/actividad22-trabajo-colaborativo/index.html" target="_blank" rel="noopener">Vista previa</a>
+              <a class="btn btn-ghost btn-sm" href="https://github.com/Erickm29/tarea-web-patitas-felices" target="_blank" rel="noopener">GitHub</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4 activity-item reveal" data-unit="U5" data-month="11">
+          <div class="tilt-wrap">
+            <article class="card-3d">
+              <div class="glare"></div>
+              <div class="thumb">
+                <img src="actividades/actividad23-alternativas-git/img/captura.png" alt="Captura de pantalla de Alternativas a Git y GitHub" loading="lazy">
+                <span class="badge-num">#23</span>
+                <span class="badge-type doc">Documento</span>
+              </div>
+              <div class="content">
+                <span class="date">27 de noviembre de 2026 · U5</span>
+                <h3>Alternativas a Git y GitHub</h3>
+                <p>Investigación en formato APA sobre Mercurial, SVN, Fossil, Perforce y plataformas como GitLab, Bitbucket, Gitea y Forgejo.</p>
+                <div class="mb-3"><span class="chip">Git</span><span class="chip">Investigación</span><span class="chip">APA</span></div>
+                <div class="d-flex flex-wrap gap-2 lift">
+                  <a class="btn btn-neon btn-sm" href="actividades/actividad23-alternativas-git/index.html" target="_blank" rel="noopener">Vista previa</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4 activity-item reveal" data-unit="U5" data-month="11">
+          <div class="tilt-wrap">
+            <article class="card-3d">
+              <div class="glare"></div>
+              <div class="thumb">
+                <img src="actividades/actividad24-netacad-final/img/captura.png" alt="Captura de pantalla de Curso Netacad: JavaScript" loading="lazy">
+                <span class="badge-num">#24</span>
+                <span class="badge-type doc">Documento</span>
+              </div>
+              <div class="content">
+                <span class="date">30 de noviembre de 2026 · U5</span>
+                <h3>Curso Netacad: JavaScript</h3>
+                <p>Avance final del curso de JavaScript de Cisco Netacad, con los módulos y exámenes completados.</p>
+                <div class="mb-3"><span class="chip">JavaScript</span><span class="chip">Netacad</span></div>
+                <div class="d-flex flex-wrap gap-2 lift">
+                  <a class="btn btn-neon btn-sm" href="actividades/actividad24-netacad-final/index.html" target="_blank" rel="noopener">Vista previa</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <span><span class="brand">&lt;PW1/&gt;</span> Programación Web I · Universidad del Valle · 2do semestre · 2026</span>
+      <span>Docente: Ing. Edwin Aguilar Verduguez</span>
+    </div>
+  </footer>
+  <script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

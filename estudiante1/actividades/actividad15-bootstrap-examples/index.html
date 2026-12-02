@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Álbum turístico de Barcelona: nueve lugares para recorrer la ciudad, hecho con Bootstrap en local.">
+    <title>Barcelona · Álbum turístico</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/estilos.css" rel="stylesheet">
+  </head>
+  <body>
+    <header>
+      <div class="collapse panel-bcn" id="navbarHeader">
+        <div class="container">
+          <div class="row">
+            <div class="col-sm-8 col-md-7 py-4">
+              <h4 class="text-white">Sobre este álbum</h4>
+              <p class="text-white-50 mb-0">
+                Una selección de lugares para empezar a conocer Barcelona: el templo de Gaudí,
+                los miradores, el casco antiguo y el mar. Cada tarjeta resume un rincón y el barrio
+                donde se encuentra.
+              </p>
+            </div>
+            <div class="col-sm-4 offset-md-1 py-4">
+              <h4 class="text-white">Recorridos</h4>
+              <ul class="list-unstyled mb-0">
+                <li><a href="#sagrada-familia" class="text-white">Modernismo</a></li>
+                <li><a href="#barri-gotic" class="text-white">Casco antiguo</a></li>
+                <li><a href="#barceloneta" class="text-white">Mar y miradores</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="navbar navbar-dark shadow-sm navbar-bcn">
+        <div class="container">
+          <a href="#inicio" class="navbar-brand marca d-flex align-items-center">
+            Barcelona
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarHeader" aria-controls="navbarHeader" aria-expanded="false" aria-label="Abrir información">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+      </div>
+      <div class="senyera" role="presentation"></div>
+    </header>
+
+    <main id="inicio">
+      <section class="py-5 text-center container">
+        <div class="row py-lg-5">
+          <div class="col-lg-8 col-md-10 mx-auto">
+            <p class="etiqueta-barrio">Turismo · España</p>
+            <h1 class="titulo-album">Barcelona en nueve miradas</h1>
+            <p class="lead text-body-secondary">
+              Del Eixample al Mediterráneo, este álbum reúne fachadas modernistas, calles góticas,
+              un mercado y la playa. Sirve como primera ruta para quien visita la ciudad por primera vez.
+            </p>
+            <p>
+              <a href="#album" class="btn btn-bcn my-2">Ver el álbum</a>
+              <a href="#mapa" class="btn btn-bcn-azul my-2">Cómo recorrerla</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <div class="album py-5 bg-body-tertiary" id="album">
+        <div class="container">
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+            <div class="col" id="sagrada-familia">
+              <div class="card shadow-sm h-100">
+                <img class="card-img-top" src="img/sagrada-familia.jpg" alt="Torres de la Sagrada Família bajo un cielo despejado">
+                <div class="card-body d-flex flex-column">
+                  <span class="etiqueta-barrio">Eixample</span>
+                  <h2 class="h5 fw-bold">Sagrada Família</h2>
+                  <p class="card-text">Basílica de Antoni Gaudí. Las torres se ven desde gran parte de la ciudad y la luz de las vidrieras cambia el interior a lo largo del día.</p>
+                  <div class="d-flex justify-content-between align-items-center mt-auto">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-ver" data-bs-toggle="modal" data-bs-target="#fichaSagrada">Ver</button>
+                      <a class="btn btn-sm btn-outline-secondary" href="#mapa">Mapa</a>
+                    </div>
+                    <small class="text-body-secondary">Mediodía</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col" id="park-guell">
+              <div class="card shadow-sm h-100">
+                <img class="card-img-top" src="img/park-guell.jpg" alt="Banco de trencadís y pabellones de la entrada del Park Güell">
+                <div class="card-body d-flex flex-column">
+                  <span class="etiqueta-barrio">Gràcia</span>
+                  <h2 class="h5 fw-bold">Park Güell</h2>
+                  <p class="card-text">Parque en la colina del Carmel. El banco de mosaico y la plaza miran hacia el mar, por encima de los tejados de Gràcia.</p>
+                  <div class="d-flex justify-content-between align-items-center mt-auto">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-ver" data-bs-toggle="modal" data-bs-target="#fichaPark">Ver</button>
+                      <a class="btn btn-sm btn-outline-secondary" href="#mapa">Mapa</a>
+                    </div>
+                    <small class="text-body-secondary">Mañana</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col" id="barri-gotic">
+              <div class="card shadow-sm h-100">
+                <img class="card-img-top" src="img/barri-gotic.jpg" alt="Calle estrecha de piedra en el Barri Gòtic">
+                <div class="card-body d-flex flex-column">
+                  <span class="etiqueta-barrio">Ciutat Vella</span>
+                  <h2 class="h5 fw-bold">Barri Gòtic</h2>
+                  <p class="card-text">El casco antiguo alrededor de la catedral. Calles estrechas, plazas pequeñas y restos de la muralla romana entre tiendas y cafés.</p>
+                  <div class="d-flex justify-content-between align-items-center mt-auto">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-ver" data-bs-toggle="modal" data-bs-target="#fichaGotic">Ver</button>
+                      <a class="btn btn-sm btn-outline-secondary" href="#mapa">Mapa</a>
+                    </div>
+                    <small class="text-body-secondary">Tarde</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col" id="casa-batllo">
+              <div class="card shadow-sm h-100">
+                <img class="card-img-top" src="img/casa-batllo.jpg" alt="Fachada de Casa Batlló con balcones y mosaico de colores">
+                <div class="card-body d-flex flex-column">
+                  <span class="etiqueta-barrio">Eixample</span>
+                  <h2 class="h5 fw-bold">Casa Batlló</h2>
+                  <p class="card-text">Fachada del paseo de Gràcia, con balcones de hierro y un revestimiento de escamas. Forma parte de la manzana del modernismo.</p>
+                  <div class="d-flex justify-content-between align-items-center mt-auto">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-ver" data-bs-toggle="modal" data-bs-target="#fichaBatllo">Ver</button>
+                      <a class="btn btn-sm btn-outline-secondary" href="#mapa">Mapa</a>
+                    </div>
+                    <small class="text-body-secondary">Mediodía</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col" id="barceloneta">
+              <div class="card shadow-sm h-100">
+                <img class="card-img-top" src="img/barceloneta.jpg" alt="Playa de la Barceloneta con el mar Mediterráneo">
+                <div class="card-body d-flex flex-column">
+                  <span class="etiqueta-barrio">Ciutat Vella</span>
+                  <h2 class="h5 fw-bold">Barceloneta</h2>
+                  <p class="card-text">El barrio marinero y su playa urbana. El paseo marítimo conecta el puerto con los chiringuitos y la línea de metro L4.</p>
+                  <div class="d-flex justify-content-between align-items-center mt-auto">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-ver" data-bs-toggle="modal" data-bs-target="#fichaBarceloneta">Ver</button>
+                      <a class="btn btn-sm btn-outline-secondary" href="#mapa">Mapa</a>
+                    </div>
+                    <small class="text-body-secondary">Atardecer</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col" id="montjuic">
+              <div class="card shadow-sm h-100">
+                <img class="card-img-top" src="img/montjuic.jpg" alt="Vista de Barcelona y el puerto desde la montaña de Montjuïc">
+                <div class="card-body d-flex flex-column">
+                  <span class="etiqueta-barrio">Sants-Montjuïc</span>
+                  <h2 class="h5 fw-bold">Montjuïc</h2>
+                  <p class="card-text">La montaña del sur de la ciudad. Desde sus terrazas se ve el puerto, y al anochecer funciona la Fuente Mágica.</p>
+                  <div class="d-flex justify-content-between align-items-center mt-auto">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-ver" data-bs-toggle="modal" data-bs-target="#fichaMontjuic">Ver</button>
+                      <a class="btn btn-sm btn-outline-secondary" href="#mapa">Mapa</a>
+                    </div>
+                    <small class="text-body-secondary">Atardecer</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col" id="el-born">
+              <div class="card shadow-sm h-100">
+                <img class="card-img-top" src="img/el-born.jpg" alt="Basílica de Santa Maria del Mar en el barrio de El Born">
+                <div class="card-body d-flex flex-column">
+                  <span class="etiqueta-barrio">Ciutat Vella</span>
+                  <h2 class="h5 fw-bold">El Born</h2>
+                  <p class="card-text">Calles del antiguo barrio de mercaderes, con Santa Maria del Mar al fondo y el Born Centre Cultural en el antiguo mercado.</p>
+                  <div class="d-flex justify-content-between align-items-center mt-auto">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-ver" data-bs-toggle="modal" data-bs-target="#fichaBorn">Ver</button>
+                      <a class="btn btn-sm btn-outline-secondary" href="#mapa">Mapa</a>
+                    </div>
+                    <small class="text-body-secondary">Mañana</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col" id="arc-de-triomf">
+              <div class="card shadow-sm h-100">
+                <img class="card-img-top" src="img/arc-de-triomf.jpg" alt="Arc de Triomf de ladrillo rojo con palmeras">
+                <div class="card-body d-flex flex-column">
+                  <span class="etiqueta-barrio">Ciutat Vella</span>
+                  <h2 class="h5 fw-bold">Arco Del Triunfo</h2>
+                  <p class="card-text">Arco de ladrillo rojo que abría la Exposición Universal de 1888. El paseo de Lluís Companys llega hasta el parque de la Ciutadella.</p>
+                  <div class="d-flex justify-content-between align-items-center mt-auto">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-ver" data-bs-toggle="modal" data-bs-target="#fichaArc">Ver</button>
+                      <a class="btn btn-sm btn-outline-secondary" href="#mapa">Mapa</a>
+                    </div>
+                    <small class="text-body-secondary">Mañana</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col" id="la-boqueria">
+              <div class="card shadow-sm h-100">
+                <img class="card-img-top" src="img/la-boqueria.jpg" alt="Puestos de fruta en el Mercado de la Boquería">
+                <div class="card-body d-flex flex-column">
+                  <span class="etiqueta-barrio">Ciutat Vella</span>
+                  <h2 class="h5 fw-bold">La Boquería</h2>
+                  <p class="card-text">Mercado de la Rambla. Los puestos de fruta, pescado y zumos ocupan la nave de hierro desde primera hora de la mañana.</p>
+                  <div class="d-flex justify-content-between align-items-center mt-auto">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-ver" data-bs-toggle="modal" data-bs-target="#fichaBoqueria">Ver</button>
+                      <a class="btn btn-sm btn-outline-secondary" href="#mapa">Mapa</a>
+                    </div>
+                    <small class="text-body-secondary">Mañana</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section class="py-5" id="mapa">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-8">
+              <h2 class="fw-bold">Cómo recorrerla</h2>
+              <p>
+                Un día alcanza para tres zonas. Por la mañana, Sagrada Família y Casa Batlló en el Eixample.
+                Al mediodía, La Boquería, el Barri Gòtic y El Born. Por la tarde, bajar a la Barceloneta
+                o subir a Montjuïc si queda luz. El Park Güell y el Arc de Triomf conviene verlos con tiempo,
+                porque quedan en extremos distintos de esa ruta.
+              </p>
+              <p class="mb-0 text-body-secondary">Metro útil: L2 y L5 para la Sagrada Família, L3 para el paseo de Gràcia y L4 para la Barceloneta.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="text-body-secondary py-5">
+      <div class="senyera mb-4" role="presentation"></div>
+      <div class="container">
+        <p class="float-end mb-1">
+          <a href="#inicio">Volver arriba</a>
+        </p>
+        <p class="mb-1 fw-bold text-dark">Barcelona</p>
+        <p class="mb-0">Álbum turístico de ejemplo, adaptado con Bootstrap 5.3 en local.</p><br>
+        <p class="mb-0">Pagina Creada por: Maycolt Erick Laime Ugarte</p>
+        <p class="mb-0">Docente: Ing. Edwin Verduguez</p>
+      </div>
+    </footer>
+
+    <div class="modal fade" id="fichaSagrada" tabindex="-1" aria-labelledby="tituloSagrada" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h5 fw-bold" id="tituloSagrada">Sagrada Família</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <p>Carrer de Mallorca, 401. La obra sigue en construcción. Conviene reservar la entrada y llegar por la fachada del Nacimiento si se quiere ver el detalle de la piedra con luz de mañana.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="fichaPark" tabindex="-1" aria-labelledby="tituloPark" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h5 fw-bold" id="tituloPark">Park Güell</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <p>La zona monumental tiene acceso limitado. El resto del parque es un mirador libre sobre la ciudad. El bus y la escalera mecánica de la calle suben el desnivel desde Travessera de Dalt.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="fichaGotic" tabindex="-1" aria-labelledby="tituloGotic" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h5 fw-bold" id="tituloGotic">Barri Gòtic</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <p>El recorrido corto sale de Plaça de Sant Jaume, pasa por la catedral y baja hacia el Call. Las calles cambian de nombre cada pocas manzanas: un mapa offline evita dar vueltas.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="fichaBatllo" tabindex="-1" aria-labelledby="tituloBatllo" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h5 fw-bold" id="tituloBatllo">Casa Batlló</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <p>Passeig de Gràcia, 43. La fachada se ve desde la acera. En la misma manzana están Casa Amatller y Casa Lleó Morera, así que el paseo vale aunque no se entre al interior.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="fichaBarceloneta" tabindex="-1" aria-labelledby="tituloBarceloneta" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h5 fw-bold" id="tituloBarceloneta">Barceloneta</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <p>El barrio conserva la trama de calles estrechas del siglo XVIII, detrás del paseo marítimo. La playa queda a unos minutos a pie desde la estación de metro Barceloneta.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="fichaMontjuic" tabindex="-1" aria-labelledby="tituloMontjuic" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h5 fw-bold" id="tituloMontjuic">Montjuïc</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <p>Se sube en teleférico, en autobús o a pie desde Plaça d'Espanya. El castillo corona la montaña y la Fuente Mágica está en la avenida que baja hacia la plaza.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="fichaBorn" tabindex="-1" aria-labelledby="tituloBorn" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h5 fw-bold" id="tituloBorn">El Born</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <p>Passeig del Born une la basílica con el antiguo mercado. Por la mañana las calles están más tranquilas; al atardecer se llenan las terrazas.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="fichaArc" tabindex="-1" aria-labelledby="tituloArc" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h5 fw-bold" id="tituloArc">Arc de Triomf</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <p>Passeig de Lluís Companys. El arco es de ladrillo visto, con esculturas en la piedra clara de la parte superior. Siguiendo el paseo se entra al parque de la Ciutadella.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="fichaBoqueria" tabindex="-1" aria-labelledby="tituloBoqueria" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h5 fw-bold" id="tituloBoqueria">La Boquería</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <p>La Rambla, 91. Abre por la mañana y cierra a media tarde. Los puestos del fondo suelen estar menos concurridos que la entrada que da a la Rambla.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
