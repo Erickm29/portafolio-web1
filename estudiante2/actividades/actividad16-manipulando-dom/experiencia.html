@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Experiencia laboral | Lizeth Santillán</title>
+  <link href="../../../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/estilos.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top" id="menu">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-shield-lock"></i> Lizeth Santillán</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link " href="index.html">Datos personales</a></li>
+        <li class="nav-item"><a class="nav-link " href="perfil.html">Perfil profesional</a></li>
+        <li class="nav-item"><a class="nav-link active" href="experiencia.html">Experiencia</a></li>
+        <li class="nav-item"><a class="nav-link " href="formacion.html">Formación</a></li>
+        <li class="nav-item"><a class="nav-link " href="proyectos.html">Proyectos</a></li>
+        <li class="nav-item"><a class="nav-link " href="referencias.html">Referencias</a></li>
+      </ul>
+      <button class="btn btn-outline-light btn-sm" id="btnTema"><i class="bi bi-moon-stars"></i> Modo oscuro</button>
+    </div>
+  </div>
+</nav>
+<main class="container my-5">
+  <div class="d-flex align-items-center mb-4">
+    <img src="assets/imagen5.jpg" alt="Logo de la empresa" width="70" class="rounded me-3">
+    <h1 class="mb-0">Experiencia laboral</h1>
+  </div>
+  <p>Haz clic en una fila para seleccionarla. Puedes agregar o eliminar experiencias.</p>
+
+  <table class="table table-hover align-middle" id="tablaExperiencia">
+    <thead class="table-dark">
+      <tr><th>Empresa</th><th>Cargo</th><th>Periodo</th><th>Acción</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>SecureNet Solutions (Santa Cruz)</td><td>Analista de Ciberseguridad (SOC)</td><td>2024 - Actualidad</td>
+          <td><button class="btn btn-sm btn-danger btn-eliminar-fila">Eliminar</button></td></tr>
+      <tr><td>CyberShield Bolivia S.R.L.</td><td>Analista de Seguridad Junior</td><td>2021 - 2024</td>
+          <td><button class="btn btn-sm btn-danger btn-eliminar-fila">Eliminar</button></td></tr>
+      <tr><td>Tecnored Santa Cruz</td><td>Pasante de Soporte y Redes</td><td>2020 - 2021</td>
+          <td><button class="btn btn-sm btn-danger btn-eliminar-fila">Eliminar</button></td></tr>
+    </tbody>
+  </table>
+
+  <h4 class="mt-4">Agregar experiencia</h4>
+  <div class="row g-2">
+    <div class="col-md-3"><input id="expEmpresa" class="form-control" placeholder="Empresa"></div>
+    <div class="col-md-3"><input id="expCargo" class="form-control" placeholder="Cargo"></div>
+    <div class="col-md-3"><input id="expPeriodo" class="form-control" placeholder="Periodo"></div>
+    <div class="col-md-3"><button class="btn btn-success w-100" id="btnAgregarExp">Agregar</button></div>
+  </div>
+</main>
+
+<footer class="text-center py-3 mt-5 bg-dark text-white">
+  <small>&copy; <span id="anio"></span> Lizeth Alizon Santillán Velásquez - Especialista en Ciberseguridad</small>
+</footer>
+<script src="../../../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
