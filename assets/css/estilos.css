@@ -184,6 +184,10 @@ section { padding: 5rem 0; }
   background: conic-gradient(from 180deg, var(--c-neon), var(--c-teal), var(--c-lime), var(--c-neon));
   box-shadow: var(--glow); margin-bottom: 1rem;
 }
+.student-card .avatar img { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; border: 3px solid var(--c-bg); }
+.profile-photo { width: 140px; height: 140px; border-radius: 50%; padding: 4px; background: conic-gradient(from 180deg, var(--c-neon), var(--c-teal), var(--c-lime), var(--c-neon)); box-shadow: var(--glow); animation: pulse-glow 3s ease-in-out infinite; }
+.profile-photo img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; border: 4px solid var(--c-bg); display: block; }
+@keyframes pulse-glow { 50% { box-shadow: 0 0 22px rgba(57,255,136,.8), 0 0 50px rgba(0,230,118,.35); } }
 .student-card .avatar.pending { background: conic-gradient(from 180deg, #1f4d34, #0f2a1c, #1f4d34); color: var(--c-muted); box-shadow: none; }
 
 /* Filtros */
